@@ -1,0 +1,64 @@
+# ==============================================================================
+# GramaSetu AI — Repository Safety, Privacy & Large-Artifact .gitignore
+# ==============================================================================
+
+# 1. Python virtual environments, bytecode & tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.conda/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 2. Credentials, API keys, secrets & private configs
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets/
+credentials.json
+*token*.json
+*.secret
+
+# 3. OS, IDE & temporary artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.bak
+*.swp
+*.log
+.vscode/
+
+# 4. Model weights, LoRA adapters, checkpoints & experiment trackers
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+*.h5
+checkpoints/
+adapters/
+models/
+wandb/
+mlruns/
+
+# 5. Raw (>100 MB), unreviewed, rejected, quarantined, or superseded datasets
+#    (Strictly preserved on local disk with SHA-256 locks; excluded from Git)
+gramasetu_rural_commerce (augmented) (1).csv
+gramasetu_audit_output/*.csv
+gramasetu_v2/v2_phase1_rejected.csv
+gramasetu_v2/v2_phase2_tier1_validation.csv
+gramasetu_v2/v2_phase2_rejected.csv
+gramasetu_v2/v2_phase2_reserved.csv
+gramasetu_v2/v2_phase2_expert_review.csv
+gramasetu_v2/phase3_pilot/*.csv

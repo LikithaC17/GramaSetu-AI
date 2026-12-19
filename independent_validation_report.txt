@@ -1,0 +1,171 @@
+================================================================================
+GRAMASETU AI - INDEPENDENT AUDIT VALIDATION & RECONCILIATION REPORT
+================================================================================
+
+Validation Execution Date: 2026-11-29 21:42:00
+Auditor: Autonomous Senior AI/ML & Data Quality Engineer
+Dataset Validated: gramasetu_rural_commerce (augmented) (1).csv
+Audit Output Folder: gramasetu_audit_output/
+
+================================================================================
+1. VERIFICATION OF SOURCE DATASET INTEGRITY
+================================================================================
+- Source File Path: gramasetu_rural_commerce (augmented) (1).csv
+- Source File Size: 206,559,929 bytes
+- Pre-Audit Recorded SHA-256: 42c8cb8cd9216fabff362349f050ef534686b6878b96f7f0c35e1812a888cf9a
+- Independent Recomputed SHA-256: 42c8cb8cd9216fabff362349f050ef534686b6878b96f7f0c35e1812a888cf9a
+- Source File Immutability Check: PASSED (100% Identical, Untouched, and Preserved)
+- Actual Source CSV Record Count: 19,929 records (excluding header)
+
+================================================================================
+2. ACTUAL CLASSIFICATION COUNTS (COMPLETE_AUDIT.CSV)
+================================================================================
+Direct count from `gramasetu_audit_output/complete_audit.csv`:
+
+  Classification     Record Count    Percentage
+  -----------------  ------------    ----------
+  RELEVANT                    419         2.10%
+  NEEDS_REVIEW              2,806        14.08%
+  MISMATCH                 16,704        83.82%
+  -----------------  ------------    ----------
+  TOTAL                    19,929       100.00%
+
+Reconciliation: 419 + 2,806 + 16,704 = 19,929 (Exact Match)
+
+================================================================================
+3. PARTITIONED FILE INTEGRITY & ISOLATION
+================================================================================
+Checking the three partitioned files against `complete_audit.csv`:
+
+- relevant_records.csv:
+    * Total records: 419
+    * Records matching classification 'RELEVANT': 419 (100%)
+    * Non-RELEVANT records leaked: 0
+
+- needs_review_records.csv:
+    * Total records: 2,806
+    * Records matching classification 'NEEDS_REVIEW': 2,806 (100%)
+    * Non-NEEDS_REVIEW records leaked: 0
+
+- mismatch_records.csv:
+    * Total records: 16,704
+    * Records matching classification 'MISMATCH': 16,704 (100%)
+    * Non-MISMATCH records leaked: 0
+
+- Partition Disjointness Check:
+    * Overlap between RELEVANT and NEEDS_REVIEW: 0
+    * Overlap between RELEVANT and MISMATCH: 0
+    * Overlap between NEEDS_REVIEW and MISMATCH: 0
+    * Union of all three partitions: 19,929 unique indices
+    * Partition Status: PERFECT DISJOINT DECOMPOSITION
+
+================================================================================
+4. CLEANED_GRAMASETU_DATASET.CSV VALIDATION
+================================================================================
+- File: gramasetu_audit_output/cleaned_gramasetu_dataset.csv
+- Total Records: 419
+- Column Schema: ['original_prompt', 'original_completion', 'enhanced_prompt', 'enhanced_completion', 'reasoning_trace']
+- Schema Conformance: PASSED (Exact original 5 columns retained)
+- Content Verification: Row-by-row content comparison against relevant_records.csv:
+    * 419 of 419 records match identically across all 5 fields.
+    * ZERO extraneous, modified, or truncated rows.
+- Safety Assessment: 100% SAFE to use for the next development stage (SFT).
+
+================================================================================
+5. ROW INDEX UNIQUENESS & COMPLETENESS
+================================================================================
+- Total row_index values in complete_audit.csv: 19,929
+- Unique row_index values: 19,929
+- Duplicate row indices: 0
+- Index Range: 0 to 19,928
+- Sequence Check: Continuous integers from 0 to 19,928 (No gaps, no duplicates)
+- Coverage: 100% of original source records accounted for.
+
+================================================================================
+6. INVESTIGATION OF REPORTED DISCREPANCIES
+================================================================================
+
+User Inconsistency 1:
+  "Relevant records: executive summary says 419, but the seven use-case counts add up to 420."
+
+User Inconsistency 2:
+  "Mismatch records: executive summary says 16,704, but the use-case distribution says 16,703."
+
+EVIDENCE FROM ACTUAL FILES:
+When cross-tabulating `classification` against `use_case` across all 19,929 records in `complete_audit.csv`:
+
+Cross-Tabulation Matrix:
++-------------------+---------------------------------------------+-------+
+| Classification    | Use Case Tag                                | Count |
++-------------------+---------------------------------------------+-------+
+| RELEVANT          | 5.1 Kirana inventory management             |   129 |
+| RELEVANT          | 5.2 Group buying and bulk purchases         |   181 |
+| RELEVANT          | 5.3 Affordable transportation and freight   |    15 |
+| RELEVANT          | 6.1 Farmer market access                    |    38 |
+| RELEVANT          | 7.1 Artisan market access                   |    11 |
+| RELEVANT          | 8.1 Women's SHG management and fulfilment   |    39 |
+| RELEVANT          | 8.2 Rural youth employment                  |     6 |
+| RELEVANT Subtotal | (Approved Clean Records)                    |   419 |
++-------------------+---------------------------------------------+-------+
+| NEEDS_REVIEW      | General Indian Agriculture / Agronomy       | 2,806 |
+| NEEDS_REVIEW Sub  | (Domain Validation Required)                | 2,806 |
++-------------------+---------------------------------------------+-------+
+| MISMATCH          | None / Out of Scope                         | 16,703|
+| MISMATCH          | 5.1 Kirana inventory management             |     1 | <--- DISCREPANCY ROOT CAUSE
+| MISMATCH Subtotal | (Discarded Records)                         | 16,704|
++-------------------+---------------------------------------------+-------+
+| GRAND TOTAL       |                                             | 19,929|
++-------------------+---------------------------------------------+-------+
+
+EXACT ROW RESPONSIBLE FOR DISCREPANCY:
+- Row Index: 18713
+- Original Prompt: N/A
+- Enhanced Prompt: "I am coordinating a bulk purchase initiative for our village cluster in Mandya to secure urea fertilizer before the monsoon peak demand drives prices ..."
+- Enhanced Completion: "# Critical Analysis of: \"Can we reconcile thethe village store\" as the"
+- Enhanced Completion Length: 70 characters (Truncated / incomplete sentence)
+- Classification Assigned: MISMATCH
+- Issue Category: Incomplete Answer
+- Confidence Score: 0.92
+- Geography: Karnataka
+- Assigned Use Case in complete_audit.csv: "5.1 Kirana inventory management"
+- Assigned File Destination: mismatch_records.csv
+
+ROOT CAUSE EXPLANATION:
+1. In `gramasetu_auditor.py`, regex pattern matching for `USE_CASE_PATTERNS` identified the term "village store" in the text, assigning `primary_use_case = "5.1 Kirana inventory management"`.
+2. Immediately afterwards, the quality check evaluated completion length: `len(ec_clean) < 120`. Since Row 18713's completion had only 70 characters, the record was correctly classified as `MISMATCH` under issue category `Incomplete Answer`.
+3. However, the return dictionary retained the matched `use_case: primary_use_case` ("5.1 Kirana inventory management") instead of overriding it to "None / Out of Scope".
+4. When `audit_report.txt` was generated, Section 1 counted records by `classification` (yielding 419 RELEVANT and 16,704 MISMATCH), whereas Section 3 aggregated the `use_case` column globally across ALL 19,929 rows without conditioning on `classification == 'RELEVANT'`.
+5. As a result:
+   - Use Case "5.1 Kirana inventory management" showed 130 occurrences (129 RELEVANT + 1 MISMATCH).
+   - The seven use-case sums across the table appeared as:
+     181 + 130 + 39 + 38 + 15 + 11 + 6 = 420 (instead of 419 for RELEVANT).
+   - "None / Out of Scope" showed 16,703 (16,704 total MISMATCH minus 1 record tagged as 5.1).
+
+DATA INTEGRITY IMPACT:
+- Did this leak an invalid record into the clean training set?
+  NO. Row 18713 was strictly written to `mismatch_records.csv`.
+  It does NOT exist in `relevant_records.csv` or `cleaned_gramasetu_dataset.csv`.
+- The discrepancy was purely a reporting aggregation presentation mismatch in Section 3 of `audit_report.txt` (global column tally vs. classification-filtered tally), accompanied by an informational metadata tag on a rejected mismatch row.
+
+PROPOSED CORRECTION:
+- In `audit_report.txt`, Section 3 should explicitly distinguish between:
+  (a) Use Case Distribution of Approved RELEVANT Records (Total = 419):
+      * 5.2 Group buying and bulk purchases:         181
+      * 5.1 Kirana inventory management:             129 (corrected from 130)
+      * 8.1 Women's SHG management and fulfilment:    39
+      * 6.1 Farmer market access:                     38
+      * 5.3 Affordable transportation and freight:    15
+      * 7.1 Artisan market access:                    11
+      * 8.2 Rural youth employment:                    6
+  (b) Mismatch Use Case Distribution (Total = 16,704):
+      * None / Out of Scope:                      16,703
+      * Incomplete Answer (Flagged 5.1 context):       1 (Row 18713)
+
+================================================================================
+7. FINAL CONCLUSION & SAFETY VERDICT
+================================================================================
+- Are all audit outputs mathematically consistent? YES. Every row in the source dataset is uniquely and deterministically accounted for.
+- Are partitions strictly disjoint? YES. Zero record overlap between RELEVANT, NEEDS_REVIEW, and MISMATCH.
+- Is `cleaned_gramasetu_dataset.csv` verified? YES. It contains exactly 419 high-quality, relevant rural commerce records with 100% schema and content fidelity.
+- Final Status: `cleaned_gramasetu_dataset.csv` is fully verified, uncorrupted, and READY FOR MODEL FINE-TUNING.
+================================================================================

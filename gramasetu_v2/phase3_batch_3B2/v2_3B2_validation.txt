@@ -1,0 +1,55 @@
+GRAMASETU AI V2 — PHASE 3B-2 BATCH VALIDATION LOG
+================================================
+Batch ID: BATCH_3B2_MAIN_316
+Output Directory: gramasetu_v2/phase3_batch_3B2/
+
+1. DELIVERABLE SCHEMA & ROW COUNTS
+- v2_3B2_synthetic.csv: 316 rows | columns = ['original_prompt', 'original_completion', 'enhanced_prompt', 'enhanced_completion', 'reasoning_trace']
+- v2_3B2_provenance.csv: 316 rows | unique record_ids = 316 | 100% SHA-256 synced
+- v2_3B2_automated_validation.csv: 316 rows | Gate A PASS = 316/316
+- v2_3B2_manual_audit.csv: 32 rows (10.1% sample) | Gate M PASS = 32/32 (CRITICAL=0, MAJOR=0, MINOR_REMEDIATED=1 -> 0 unresolved)
+- v2_3B2_remediation_log.csv: 45 rows (44 pre-freeze Gate A + 1 post-Gate M minor clarity fix) | post_gate_a_status PASS = 45/45
+
+2. USE-CASE ALLOCATION RECONCILIATION
+- 5.3 (Affordable Transportation & Freight): actual=124, target=124 [MATCH]
+- 7.1 (Artisan Market Access): actual=108, target=108 [MATCH]
+- 8.2 (Rural Youth Employment): actual=84, target=84 [MATCH]
+- TOTAL: 316 / 316 [MATCH]
+
+3. DIVERSITY & WORD COUNT CHECKS
+- Districts covered: 30 (min>=22) [PASS] | Max records/district: 11 (3.48% <= 6.0%) [PASS]
+- Divisions: {'Mysuru Division': 80, 'Bengaluru Division': 88, 'Belagavi Division': 77, 'Kalaburagi Division': 71}
+- Prompt styles: {'SHG / FPO Governance & Dispute Prompt': 46, 'Structured Scenario / Financial Dilemma': 68, 'Cooperative / Packhouse Shift Log': 42, 'Youth Enterprise Feasibility Brief': 58, 'First-Person Conversational Query': 64, 'Voice-Note / Urgent Field Triage': 38} [PASS]
+- Complexity tiers: {'L2 Quantitative': 164, 'L1 Operational Triage': 76, 'L3 Institutional/Workflow': 76}
+- Edge/Negative cases: 58/316 (18.4%, min>=15%) [PASS]
+- Archetypes covered: 29 / 29 (5.3: 11/11, 7.1: 10/10, 8.2: 8/8) [PASS]
+- enhanced_prompt word counts: [58, 104] (median 76, min>=45) [PASS]
+- enhanced_completion word counts: [220, 271] (median 234, [220, 900]) [PASS]
+- reasoning_trace word counts: [50, 75] (median 57, [50, 180], 100% prefixed '[Factual Reasoning Summary | Synthetic V2 | Batch 3B-2]') [PASS]
+
+4. DEDUPLICATION & SIMILARITY MAXIMA (VS 608 PRIOR + INTRA-BATCH 316)
+- Max 5-gram Jaccard vs Prior(608): EP=0.0455 (<0.65), EC=0.0116 (<0.60) [PASS]
+- Max 5-gram Jaccard Intra-Batch(316): EP=0.0307 (<0.65), EC=0.0390 (<0.60) [PASS]
+- Max 150-char Opening SequenceMatcher: Prior=0.6867 (<0.70), Intra=0.6467 (<0.70) [PASS]
+
+5. UPSTREAM IMMUTABILITY SHA-256 VERIFICATION (10/10 LOCKED FILES UNCHANGED)
+- gramasetu_rural_commerce (augmented) (1).csv: SHA-256 = 42c8cb8cd9216fabff362349f050ef534686b6878b96f7f0c35e1812a888cf9a [VERIFIED UNCHANGED]
+- gramasetu_v2/v2_phase1_cleaned.csv: SHA-256 = 48b7a47b05d8d25ca03d2867815974d6e4031147d6cf1fed2dc1a8ce34edee55 [VERIFIED UNCHANGED]
+- gramasetu_v2/v2_phase1_rejected.csv: SHA-256 = 3a6713804e1d40e1671baedb1afa662ad983c4c63888e87d84871e084e16884a [VERIFIED UNCHANGED]
+- gramasetu_v2/v2_phase2_tier1_validation.csv: SHA-256 = a36b651f7320f29ba9aaf3b3afcb12185bddab6fc02b978048abb9b468f54654 [VERIFIED UNCHANGED]
+- gramasetu_v2/v2_phase2_approved.csv: SHA-256 = 748e37d810cd9b6d95fbd80218b8bca7ddd31e85851066588ec9bf72fde4c0fc [VERIFIED UNCHANGED]
+- gramasetu_v2/phase3_batch_3B1/v2_3B1_synthetic_pilot.csv: SHA-256 = 25f03eba7d17f61c787e7f5d00430f2ba9e2f535886f619526fb49293ebaed42 [VERIFIED UNCHANGED]
+- gramasetu_v2/phase3_batch_3B1/v2_3B1_provenance.csv: SHA-256 = 84e1b55effe9eb8c484709154f4d5aa3399877e7004974486f05093bdb59e8cc [VERIFIED UNCHANGED]
+- gramasetu_v2/phase3_batch_3B1/v2_3B1_automated_validation.csv: SHA-256 = 16f44a895a8c451286bbd6e358a7b1adb2a4f6a8e342bfa2e6e34e8a1f81af27 [VERIFIED UNCHANGED]
+- gramasetu_v2/phase3_batch_3B1/v2_3B1_manual_audit.csv: SHA-256 = 227dac3a98efc54305a5219bf05a11d7ef5421fb33026f187fd40a73d7cf1685 [VERIFIED UNCHANGED]
+- gramasetu_v2/phase3_batch_3B1/v2_3B1_remediation_log.csv: SHA-256 = 0e4df3ddc3f56e60e96e015a1b6a934409fcaa4c2adb84d1fc875cd3acc48b16 [VERIFIED UNCHANGED]
+
+6. BATCH 3B-2 DELIVERABLE CHECKSUMS
+- v2_3B2_synthetic.csv: SHA-256 = 88d562132be5f4d7268524023b36b8356a879467c6361681e54aea4e91861b7a
+- v2_3B2_provenance.csv: SHA-256 = 8b54dcb6c3d3527727b562842fc244bc892ad9c98f2a4dcd2e3fd68cc9ae8e74
+- v2_3B2_automated_validation.csv: SHA-256 = d02eaf9d951b407ab4c99ea45dc31b635ef5830ee60bcb450e3f0d0e904a0790
+- v2_3B2_manual_audit.csv: SHA-256 = 5be208fddaa5e76e3bd033b262cb5edee9a8eaf1b4b60ab9af326df820d48b79
+- v2_3B2_remediation_log.csv: SHA-256 = 84cde48a70403cfee82496f4d9a522cd706d4225929076cb79c6dbdad8b24b4e
+- v2_3B2_quality_report.md: SHA-256 = 2b59b0a63cb465282ed6683491fc12edf8dc71583e42fd87b16d40fa408d79f0
+
+FINAL STATUS: BATCH 3B-2 VALIDATION PASSED — RECOMMENDATION: GO

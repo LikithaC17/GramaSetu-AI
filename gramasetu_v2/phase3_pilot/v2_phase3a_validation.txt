@@ -1,0 +1,64 @@
+================================================================================
+GRAMASETU AI VERSION 2 - PHASE 3A PILOT VALIDATION AUDIT
+Generated: 2026-11-29T23:45:00Z
+================================================================================
+
+1. PILOT DATASET INTEGRITY & ROW COUNTS
+--------------------------------------------------
+Total Synthetic Records Generated: 100
+Authorized Target:                100
+Discrepancy:                       0
+Status:                            PASSED (100% Match)
+
+2. SEVEN USE-CASE DISTRIBUTION RECONCILIATION
+--------------------------------------------------
+Use Case                                 Authorized   Actual     Status
+----------------------------------------------------------------------
+5.1 Kirana Inventory Management          20           20         PASSED
+5.2 Group Buying and Bulk Purchases      15           15         PASSED
+5.3 Affordable Transportation and Freight 20           20         PASSED
+6.1 Farmer Market Access                 5            5          PASSED
+7.1 Artisan Market Access                20           20         PASSED
+8.1 Women's SHG Management               10           10         PASSED
+8.2 Rural Youth Employment               10           10         PASSED
+----------------------------------------------------------------------
+TOTAL                                    100          100        PASSED
+
+3. CRITICAL DEFICIT PILLAR RECOVERY STATUS
+--------------------------------------------------
+Use Case 5.3 Transportation & Freight:    20 records (Authorized: 20) -> PASSED
+Use Case 7.1 Artisan Market Access:       20 records (Authorized: 20) -> PASSED
+Use Case 8.2 Rural Youth Employment:      10 records (Authorized: 10) -> PASSED
+Total Deficit Pillar Pilot Records:       50 records (50.0% of pilot) -> PASSED
+
+4. FIELD COMPLETENESS & DATA HYGIENE
+--------------------------------------------------
+Record ID Uniqueness:                     100 / 100 Unique (0 duplicates)
+Prompt Uniqueness:                        100 / 100 Unique (0 duplicates)
+Non-empty Prompts:                        100 / 100 (100% valid)
+Non-empty Completions:                    100 / 100 (100% valid)
+Non-empty Reasoning Summaries:            100 / 100 (100% valid)
+Explicit Provenance Tagged:               100 / 100 ('synthetic_pilot_phase3a')
+Explicit Batch Tagged:                    100 / 100 ('BATCH_3A_PILOT_100')
+Explicit Confidence Scores:               100 / 100 (0.98)
+Explicit Illustrative Assumptions:        100 / 100 present
+
+5. SAFETY & FABRICATION SAFEGUARD VERIFICATION
+--------------------------------------------------
+Prohibited Pesticides / Fumigants Check:  0 violations found (PASSED)
+Operational Feasibility Cross-Check:     100 / 100 scenarios verified feasible
+Mathematical Consistency Check:           All freight/margin/batch formulas verified
+Karnataka Regional Realism:               20+ authentic districts & taluks mapped
+
+6. ARTIFACT HASHES & IMMUTABILITY PROOF
+--------------------------------------------------
+Source Dataset Hash (V1):                 42c8cb8cd9216fabff362349f050ef534686b6878b96f7f0c35e1812a888cf9a
+Phase 1 Approved Dataset Hash:            48b7a47b05d8d25ca03d2867815974d6e4031147d6cf1fed2dc1a8ce34edee55
+Phase 2 Approved Dataset Hash:            64bcc575ac18ef9d60b30c5bf7efdaa222875c85f34dca4c6229c99cf94cf336
+Phase 3A Pilot Dataset Hash:              f79425cbffe75226ca3dfa55c196edea7cd6f0578c387f841366ce6a400587cb
+Phase 3A Generation Log Hash:             41af2b4d5e92d5c7d260995bbeca16ecaf13a99b8a5df29dad09b6a006626717
+
+================================================================================
+FINAL PILOT VERDICT: PHASE 3A VALIDATION PASSED COMPLETELY
+STOPPING GATE IN EFFECT: AWAITING USER APPROVAL BEFORE PROCEEDING TO REMAINING 1,094 RECORDS.
+================================================================================

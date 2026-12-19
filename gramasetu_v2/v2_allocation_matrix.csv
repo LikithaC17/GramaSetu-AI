@@ -1,0 +1,9 @@
+use_case_id,use_case_name,baseline_v1_clean,tier1_accepted,synthetic_augmentation,final_target_v2,final_percentage,deficit_pillar_flag
+5.1,Kirana inventory management,124,0,276,400,20.0%,No
+5.2,Group buying and bulk purchases,174,75,251,500,25.0%,No
+5.3,Affordable transportation and freight,15,110,175,300,15.0%,Yes
+6.1,Farmer market access,37,215,48,300,15.0%,No
+7.1,Artisan market access,11,0,189,200,10.0%,Yes
+8.1,Women's SHG management and fulfilment,39,0,161,200,10.0%,No
+8.2,Rural youth employment,6,0,94,100,5.0%,Yes
+TOTALS,All Seven Use Cases,406,400,1194,2000,100.0%,3 Deficit Pillars (458 Synthetic)

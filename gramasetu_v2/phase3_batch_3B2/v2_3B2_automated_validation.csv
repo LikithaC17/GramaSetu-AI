@@ -1,0 +1,317 @@
+record_id,batch_row_number,use_case_id,archetype_id,target_district,ep_word_count,ec_word_count,rt_word_count,ep_min45_pass,ec_range_pass,rt_range_pass,rt_prefix_pass,ending_punct_pass,quote_balance_pass,blacklist_pass,valid_district_div_pass,archetype_valid_pass,max_prior608_ep_jacc5,max_prior608_ec_jacc5,max_intra_ep_jacc5,max_intra_ec_jacc5,max_prior608_open_seqm,max_intra_open_seqm,dedup_pass,gate_a_status,issues
+GS-V2-3B2-001,1,5.3,SC-5.3-01,Hassan,77,253,68,True,True,True,True,True,True,True,True,True,0.0054,0.0000,0.0063,0.0000,0.4133,0.6000,True,PASS,NONE
+GS-V2-3B2-002,2,5.3,SC-5.3-01,Ramanagara,79,242,62,True,True,True,True,True,True,True,True,True,0.0000,0.0019,0.0059,0.0000,0.4467,0.4600,True,PASS,NONE
+GS-V2-3B2-003,3,5.3,SC-5.3-01,Haveri,74,233,58,True,True,True,True,True,True,True,True,True,0.0050,0.0000,0.0059,0.0000,0.3667,0.5600,True,PASS,NONE
+GS-V2-3B2-004,4,5.3,SC-5.3-01,Bengaluru Rural,82,236,63,True,True,True,True,True,True,True,True,True,0.0056,0.0000,0.0000,0.0000,0.5733,0.4733,True,PASS,NONE
+GS-V2-3B2-005,5,5.3,SC-5.3-01,Chikkaballapura,78,235,63,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0019,0.4800,0.6200,True,PASS,NONE
+GS-V2-3B2-006,6,5.3,SC-5.3-01,Raichur,78,232,66,True,True,True,True,True,True,True,True,True,0.0065,0.0007,0.0000,0.0019,0.5133,0.5533,True,PASS,NONE
+GS-V2-3B2-007,7,5.3,SC-5.3-01,Haveri,85,254,73,True,True,True,True,True,True,True,True,True,0.0048,0.0000,0.0057,0.0000,0.4133,0.5600,True,PASS,NONE
+GS-V2-3B2-008,8,5.3,SC-5.3-01,Koppal,74,238,59,True,True,True,True,True,True,True,True,True,0.0169,0.0000,0.0000,0.0021,0.4733,0.5067,True,PASS,NONE
+GS-V2-3B2-009,9,5.3,SC-5.3-01,Vijayanagara,75,220,69,True,True,True,True,True,True,True,True,True,0.0056,0.0000,0.0060,0.0000,0.4667,0.5200,True,PASS,NONE
+GS-V2-3B2-010,10,5.3,SC-5.3-01,Raichur,70,233,70,True,True,True,True,True,True,True,True,True,0.0000,0.0039,0.0000,0.0000,0.4200,0.5200,True,PASS,NONE
+GS-V2-3B2-011,11,5.3,SC-5.3-01,Mandya,87,248,67,True,True,True,True,True,True,True,True,True,0.0114,0.0000,0.0060,0.0040,0.4600,0.5867,True,PASS,NONE
+GS-V2-3B2-012,12,5.3,SC-5.3-01,Vijayanagara,75,236,66,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0130,0.0040,0.4533,0.5200,True,PASS,NONE
+GS-V2-3B2-013,13,5.3,SC-5.3-02,Koppal,81,232,69,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.5400,0.5533,True,PASS,NONE
+GS-V2-3B2-014,14,5.3,SC-5.3-02,Mysuru,78,234,69,True,True,True,True,True,True,True,True,True,0.0000,0.0021,0.0058,0.0104,0.4933,0.5267,True,PASS,NONE
+GS-V2-3B2-015,15,5.3,SC-5.3-02,Bagalkote,73,229,66,True,True,True,True,True,True,True,True,True,0.0000,0.0022,0.0129,0.0104,0.5067,0.6333,True,PASS,NONE
+GS-V2-3B2-016,16,5.3,SC-5.3-02,Chikkaballapura,78,232,65,True,True,True,True,True,True,True,True,True,0.0057,0.0000,0.0256,0.0084,0.5133,0.6133,True,PASS,NONE
+GS-V2-3B2-017,17,5.3,SC-5.3-02,Davanagere,81,230,69,True,True,True,True,True,True,True,True,True,0.0061,0.0000,0.0000,0.0020,0.4400,0.5000,True,PASS,NONE
+GS-V2-3B2-018,18,5.3,SC-5.3-02,Kolar,76,237,65,True,True,True,True,True,True,True,True,True,0.0195,0.0000,0.0256,0.0020,0.5000,0.5600,True,PASS,NONE
+GS-V2-3B2-019,19,5.3,SC-5.3-02,Kalaburagi,81,222,66,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0112,0.0000,0.4400,0.5000,True,PASS,NONE
+GS-V2-3B2-020,20,5.3,SC-5.3-02,Bengaluru Rural,76,235,67,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0065,0.0000,0.4867,0.5733,True,PASS,NONE
+GS-V2-3B2-021,21,5.3,SC-5.3-02,Belagavi,74,220,67,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0064,0.0084,0.4133,0.4600,True,PASS,NONE
+GS-V2-3B2-022,22,5.3,SC-5.3-02,Hassan,77,240,69,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0057,0.0000,0.3933,0.6067,True,PASS,NONE
+GS-V2-3B2-023,23,5.3,SC-5.3-02,Uttara Kannada,75,248,64,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0258,0.0021,0.4067,0.6000,True,PASS,NONE
+GS-V2-3B2-024,24,5.3,SC-5.3-02,Udupi,85,235,69,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0112,0.0020,0.4400,0.5933,True,PASS,NONE
+GS-V2-3B2-025,25,5.3,SC-5.3-03,Bidar,78,231,68,True,True,True,True,True,True,True,True,True,0.0000,0.0020,0.0000,0.0066,0.4067,0.5267,True,PASS,NONE
+GS-V2-3B2-026,26,5.3,SC-5.3-03,Raichur,77,239,68,True,True,True,True,True,True,True,True,True,0.0000,0.0020,0.0000,0.0066,0.3667,0.4800,True,PASS,NONE
+GS-V2-3B2-027,27,5.3,SC-5.3-03,Chikkaballapura,74,220,65,True,True,True,True,True,True,True,True,True,0.0073,0.0022,0.0061,0.0024,0.4400,0.6200,True,PASS,NONE
+GS-V2-3B2-028,28,5.3,SC-5.3-03,Dharwad,77,237,67,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0063,0.0000,0.4800,0.5867,True,PASS,NONE
+GS-V2-3B2-029,29,5.3,SC-5.3-03,Vijayapura,75,247,71,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0068,0.0020,0.4400,0.5667,True,PASS,NONE
+GS-V2-3B2-030,30,5.3,SC-5.3-03,Mysuru,73,222,60,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0058,0.0022,0.4200,0.6000,True,PASS,NONE
+GS-V2-3B2-031,31,5.3,SC-5.3-03,Chikkamagaluru,72,233,62,True,True,True,True,True,True,True,True,True,0.0000,0.0021,0.0071,0.0041,0.4133,0.6067,True,PASS,NONE
+GS-V2-3B2-032,32,5.3,SC-5.3-03,Dharwad,77,225,66,True,True,True,True,True,True,True,True,True,0.0060,0.0000,0.0258,0.0024,0.4667,0.6267,True,PASS,NONE
+GS-V2-3B2-033,33,5.3,SC-5.3-03,Ballari,75,244,62,True,True,True,True,True,True,True,True,True,0.0057,0.0000,0.0000,0.0022,0.4733,0.5600,True,PASS,NONE
+GS-V2-3B2-034,34,5.3,SC-5.3-03,Yadgir,75,241,64,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0061,0.4667,0.5333,True,PASS,NONE
+GS-V2-3B2-035,35,5.3,SC-5.3-03,Bidar,76,227,66,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0064,0.0021,0.4733,0.5933,True,PASS,NONE
+GS-V2-3B2-036,36,5.3,SC-5.3-04,Davanagere,77,248,69,True,True,True,True,True,True,True,True,True,0.0056,0.0021,0.0068,0.0022,0.4933,0.5667,True,PASS,NONE
+GS-V2-3B2-037,37,5.3,SC-5.3-04,Udupi,83,248,75,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0061,0.4133,0.5400,True,PASS,NONE
+GS-V2-3B2-038,38,5.3,SC-5.3-04,Davanagere,71,221,64,True,True,True,True,True,True,True,True,True,0.0000,0.0020,0.0000,0.0022,0.4400,0.5200,True,PASS,NONE
+GS-V2-3B2-039,39,5.3,SC-5.3-04,Kodagu,86,222,75,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4200,0.5267,True,PASS,NONE
+GS-V2-3B2-040,40,5.3,SC-5.3-04,Raichur,82,233,65,True,True,True,True,True,True,True,True,True,0.0057,0.0040,0.0000,0.0000,0.3933,0.4800,True,PASS,NONE
+GS-V2-3B2-041,41,5.3,SC-5.3-04,Tumakuru,75,227,61,True,True,True,True,True,True,True,True,True,0.0111,0.0084,0.0060,0.0000,0.4000,0.5200,True,PASS,NONE
+GS-V2-3B2-042,42,5.3,SC-5.3-04,Vijayanagara,74,222,62,True,True,True,True,True,True,True,True,True,0.0000,0.0045,0.0065,0.0023,0.4733,0.5600,True,PASS,NONE
+GS-V2-3B2-043,43,5.3,SC-5.3-04,Gadag,75,220,72,True,True,True,True,True,True,True,True,True,0.0132,0.0039,0.0000,0.0022,0.5267,0.6267,True,PASS,NONE
+GS-V2-3B2-044,44,5.3,SC-5.3-04,Koppal,77,225,73,True,True,True,True,True,True,True,True,True,0.0000,0.0060,0.0064,0.0000,0.5133,0.4600,True,PASS,NONE
+GS-V2-3B2-045,45,5.3,SC-5.3-04,Bagalkote,85,226,69,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0062,0.0040,0.4200,0.5733,True,PASS,NONE
+GS-V2-3B2-046,46,5.3,SC-5.3-04,Yadgir,79,246,75,True,True,True,True,True,True,True,True,True,0.0056,0.0000,0.0000,0.0000,0.4733,0.5533,True,PASS,NONE
+GS-V2-3B2-047,47,5.3,SC-5.3-05,Davanagere,68,231,69,True,True,True,True,True,True,True,True,True,0.0066,0.0000,0.0000,0.0020,0.5600,0.6267,True,PASS,NONE
+GS-V2-3B2-048,48,5.3,SC-5.3-05,Ballari,71,233,64,True,True,True,True,True,True,True,True,True,0.0132,0.0000,0.0142,0.0021,0.4800,0.5933,True,PASS,NONE
+GS-V2-3B2-049,49,5.3,SC-5.3-05,Shivamogga,73,224,66,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0138,0.0000,0.4200,0.5467,True,PASS,NONE
+GS-V2-3B2-050,50,5.3,SC-5.3-05,Haveri,81,227,68,True,True,True,True,True,True,True,True,True,0.0058,0.0000,0.0064,0.0022,0.4667,0.5933,True,PASS,NONE
+GS-V2-3B2-051,51,5.3,SC-5.3-05,Dakshina Kannada,73,220,67,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0142,0.0022,0.4600,0.6000,True,PASS,NONE
+GS-V2-3B2-052,52,5.3,SC-5.3-05,Belagavi,71,221,68,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0138,0.0000,0.4333,0.5200,True,PASS,NONE
+GS-V2-3B2-053,53,5.3,SC-5.3-05,Kodagu,80,222,64,True,True,True,True,True,True,True,True,True,0.0068,0.0009,0.0133,0.0021,0.4400,0.5800,True,PASS,NONE
+GS-V2-3B2-054,54,5.3,SC-5.3-05,Uttara Kannada,83,238,66,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0058,0.0021,0.4800,0.5800,True,PASS,NONE
+GS-V2-3B2-055,55,5.3,SC-5.3-05,Kolar,77,222,65,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0058,0.0000,0.4800,0.5267,True,PASS,NONE
+GS-V2-3B2-056,56,5.3,SC-5.3-05,Chikkaballapura,67,220,69,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0136,0.0000,0.5000,0.4800,True,PASS,NONE
+GS-V2-3B2-057,57,5.3,SC-5.3-05,Bagalkote,74,221,71,True,True,True,True,True,True,True,True,True,0.0060,0.0000,0.0133,0.0021,0.4733,0.5200,True,PASS,NONE
+GS-V2-3B2-058,58,5.3,SC-5.3-06,Chamarajanagar,76,233,62,True,True,True,True,True,True,True,True,True,0.0058,0.0000,0.0065,0.0020,0.4533,0.4933,True,PASS,NONE
+GS-V2-3B2-059,59,5.3,SC-5.3-06,Ramanagara,75,226,65,True,True,True,True,True,True,True,True,True,0.0064,0.0000,0.0065,0.0065,0.4600,0.5067,True,PASS,NONE
+GS-V2-3B2-060,60,5.3,SC-5.3-06,Chamarajanagar,78,240,64,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0058,0.0000,0.4667,0.5400,True,PASS,NONE
+GS-V2-3B2-061,61,5.3,SC-5.3-06,Bengaluru Rural,78,228,66,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0058,0.0020,0.4200,0.4733,True,PASS,NONE
+GS-V2-3B2-062,62,5.3,SC-5.3-06,Koppal,74,223,64,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0136,0.0065,0.4533,0.5800,True,PASS,NONE
+GS-V2-3B2-063,63,5.3,SC-5.3-06,Ramanagara,91,271,68,True,True,True,True,True,True,True,True,True,0.0222,0.0019,0.0000,0.0000,0.4867,0.4733,True,PASS,NONE
+GS-V2-3B2-064,64,5.3,SC-5.3-06,Hassan,88,242,61,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0059,0.0021,0.4667,0.5067,True,PASS,NONE
+GS-V2-3B2-065,65,5.3,SC-5.3-06,Udupi,76,232,61,True,True,True,True,True,True,True,True,True,0.0056,0.0000,0.0000,0.0020,0.4733,0.5267,True,PASS,NONE
+GS-V2-3B2-066,66,5.3,SC-5.3-06,Gadag,84,235,59,True,True,True,True,True,True,True,True,True,0.0119,0.0021,0.0185,0.0000,0.5333,0.5267,True,PASS,NONE
+GS-V2-3B2-067,67,5.3,SC-5.3-06,Vijayapura,72,233,60,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4400,0.5333,True,PASS,NONE
+GS-V2-3B2-068,68,5.3,SC-5.3-06,Chamarajanagar,81,228,59,True,True,True,True,True,True,True,True,True,0.0060,0.0000,0.0000,0.0021,0.4733,0.5867,True,PASS,NONE
+GS-V2-3B2-069,69,5.3,SC-5.3-07,Chamarajanagar,72,234,61,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0185,0.0390,0.5067,0.5200,True,PASS,NONE
+GS-V2-3B2-070,70,5.3,SC-5.3-07,Raichur,74,228,64,True,True,True,True,True,True,True,True,True,0.0000,0.0008,0.0069,0.0021,0.4133,0.5000,True,PASS,NONE
+GS-V2-3B2-071,71,5.3,SC-5.3-07,Kodagu,68,228,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0069,0.0166,0.4867,0.4933,True,PASS,NONE
+GS-V2-3B2-072,72,5.3,SC-5.3-07,Kalaburagi,67,247,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0074,0.0080,0.4600,0.5800,True,PASS,NONE
+GS-V2-3B2-073,73,5.3,SC-5.3-07,Shivamogga,73,238,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0143,0.4867,0.5933,True,PASS,NONE
+GS-V2-3B2-074,74,5.3,SC-5.3-07,Shivamogga,70,225,59,True,True,True,True,True,True,True,True,True,0.0062,0.0000,0.0068,0.0390,0.4733,0.6467,True,PASS,NONE
+GS-V2-3B2-075,75,5.3,SC-5.3-07,Mysuru,72,242,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0066,0.0061,0.4267,0.5133,True,PASS,NONE
+GS-V2-3B2-076,76,5.3,SC-5.3-07,Yadgir,66,246,56,True,True,True,True,True,True,True,True,True,0.0062,0.0000,0.0000,0.0040,0.4667,0.5267,True,PASS,NONE
+GS-V2-3B2-077,77,5.3,SC-5.3-07,Davanagere,65,240,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0074,0.0143,0.6200,0.5733,True,PASS,NONE
+GS-V2-3B2-078,78,5.3,SC-5.3-07,Chikkamagaluru,69,240,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0067,0.0213,0.5067,0.6400,True,PASS,NONE
+GS-V2-3B2-079,79,5.3,SC-5.3-07,Mandya,66,237,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0068,0.0166,0.4733,0.5067,True,PASS,NONE
+GS-V2-3B2-080,80,5.3,SC-5.3-08,Koppal,71,240,56,True,True,True,True,True,True,True,True,True,0.0000,0.0021,0.0065,0.0061,0.4533,0.5133,True,PASS,NONE
+GS-V2-3B2-081,81,5.3,SC-5.3-08,Ballari,70,240,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0071,0.0020,0.4267,0.4600,True,PASS,NONE
+GS-V2-3B2-082,82,5.3,SC-5.3-08,Chikkaballapura,80,222,57,True,True,True,True,True,True,True,True,True,0.0058,0.0000,0.0062,0.0000,0.4933,0.5067,True,PASS,NONE
+GS-V2-3B2-083,83,5.3,SC-5.3-08,Bagalkote,72,238,54,True,True,True,True,True,True,True,True,True,0.0000,0.0043,0.0068,0.0021,0.4267,0.5000,True,PASS,NONE
+GS-V2-3B2-084,84,5.3,SC-5.3-08,Chamarajanagar,69,244,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4467,0.5067,True,PASS,NONE
+GS-V2-3B2-085,85,5.3,SC-5.3-08,Vijayapura,79,229,55,True,True,True,True,True,True,True,True,True,0.0000,0.0021,0.0065,0.0021,0.4867,0.5200,True,PASS,NONE
+GS-V2-3B2-086,86,5.3,SC-5.3-08,Raichur,86,227,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.4600,0.5400,True,PASS,NONE
+GS-V2-3B2-087,87,5.3,SC-5.3-08,Chikkamagaluru,70,242,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0071,0.0020,0.4733,0.4933,True,PASS,NONE
+GS-V2-3B2-088,88,5.3,SC-5.3-08,Shivamogga,70,243,60,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0071,0.0061,0.4533,0.5600,True,PASS,NONE
+GS-V2-3B2-089,89,5.3,SC-5.3-08,Vijayapura,79,250,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0020,0.4533,0.4533,True,PASS,NONE
+GS-V2-3B2-090,90,5.3,SC-5.3-08,Dakshina Kannada,67,235,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4533,0.4933,True,PASS,NONE
+GS-V2-3B2-091,91,5.3,SC-5.3-09,Mysuru,73,234,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0069,0.0041,0.4667,0.4800,True,PASS,NONE
+GS-V2-3B2-092,92,5.3,SC-5.3-09,Gadag,73,243,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0207,0.5133,0.4733,True,PASS,NONE
+GS-V2-3B2-093,93,5.3,SC-5.3-09,Kodagu,72,230,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0070,0.0000,0.4333,0.4667,True,PASS,NONE
+GS-V2-3B2-094,94,5.3,SC-5.3-09,Bengaluru Rural,68,228,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0069,0.0041,0.4667,0.4867,True,PASS,NONE
+GS-V2-3B2-095,95,5.3,SC-5.3-09,Yadgir,67,226,53,True,True,True,True,True,True,True,True,True,0.0000,0.0042,0.0070,0.0207,0.4133,0.4533,True,PASS,NONE
+GS-V2-3B2-096,96,5.3,SC-5.3-09,Kolar,66,221,52,True,True,True,True,True,True,True,True,True,0.0068,0.0000,0.0069,0.0000,0.5000,0.4867,True,PASS,NONE
+GS-V2-3B2-097,97,5.3,SC-5.3-09,Mysuru,81,222,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0020,0.4267,0.4267,True,PASS,NONE
+GS-V2-3B2-098,98,5.3,SC-5.3-09,Uttara Kannada,71,220,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0071,0.0021,0.4800,0.4933,True,PASS,NONE
+GS-V2-3B2-099,99,5.3,SC-5.3-09,Dharwad,71,239,53,True,True,True,True,True,True,True,True,True,0.0056,0.0000,0.0069,0.0000,0.4667,0.4867,True,PASS,NONE
+GS-V2-3B2-100,100,5.3,SC-5.3-09,Chamarajanagar,68,227,50,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0068,0.0021,0.4400,0.4800,True,PASS,NONE
+GS-V2-3B2-101,101,5.3,SC-5.3-09,Chitradurga,67,223,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0060,0.0021,0.4800,0.5600,True,PASS,NONE
+GS-V2-3B2-102,102,5.3,SC-5.3-10,Chikkaballapura,84,220,54,True,True,True,True,True,True,True,True,True,0.0057,0.0000,0.0061,0.0000,0.5400,0.5867,True,PASS,NONE
+GS-V2-3B2-103,103,5.3,SC-5.3-10,Tumakuru,67,225,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4933,0.5333,True,PASS,NONE
+GS-V2-3B2-104,104,5.3,SC-5.3-10,Chitradurga,74,225,51,True,True,True,True,True,True,True,True,True,0.0055,0.0000,0.0000,0.0000,0.4333,0.5867,True,PASS,NONE
+GS-V2-3B2-105,105,5.3,SC-5.3-10,Ramanagara,76,221,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0065,0.0000,0.5133,0.5933,True,PASS,NONE
+GS-V2-3B2-106,106,5.3,SC-5.3-10,Hassan,72,236,51,True,True,True,True,True,True,True,True,True,0.0053,0.0000,0.0000,0.0000,0.4200,0.5133,True,PASS,NONE
+GS-V2-3B2-107,107,5.3,SC-5.3-10,Uttara Kannada,75,226,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4533,0.5933,True,PASS,NONE
+GS-V2-3B2-108,108,5.3,SC-5.3-10,Raichur,75,234,54,True,True,True,True,True,True,True,True,True,0.0057,0.0000,0.0000,0.0000,0.4600,0.5000,True,PASS,NONE
+GS-V2-3B2-109,109,5.3,SC-5.3-10,Ramanagara,74,229,56,True,True,True,True,True,True,True,True,True,0.0059,0.0064,0.0000,0.0045,0.4533,0.4867,True,PASS,NONE
+GS-V2-3B2-110,110,5.3,SC-5.3-10,Chikkamagaluru,70,238,50,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0153,0.0041,0.4733,0.4867,True,PASS,NONE
+GS-V2-3B2-111,111,5.3,SC-5.3-10,Belagavi,89,220,52,True,True,True,True,True,True,True,True,True,0.0000,0.0023,0.0000,0.0045,0.4800,0.5800,True,PASS,NONE
+GS-V2-3B2-112,112,5.3,SC-5.3-10,Shivamogga,62,225,50,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4600,0.4733,True,PASS,NONE
+GS-V2-3B2-113,113,5.3,SC-5.3-11,Bagalkote,65,227,52,True,True,True,True,True,True,True,True,True,0.0455,0.0000,0.0076,0.0088,0.4733,0.4800,True,PASS,NONE
+GS-V2-3B2-114,114,5.3,SC-5.3-11,Shivamogga,63,223,53,True,True,True,True,True,True,True,True,True,0.0000,0.0022,0.0071,0.0045,0.4933,0.5733,True,PASS,NONE
+GS-V2-3B2-115,115,5.3,SC-5.3-11,Gadag,68,222,53,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0045,0.5600,0.5267,True,PASS,NONE
+GS-V2-3B2-116,116,5.3,SC-5.3-11,Bagalkote,70,222,51,True,True,True,True,True,True,True,True,True,0.0000,0.0022,0.0000,0.0045,0.5467,0.5933,True,PASS,NONE
+GS-V2-3B2-117,117,5.3,SC-5.3-11,Gadag,62,221,50,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0068,0.0045,0.4867,0.5533,True,PASS,NONE
+GS-V2-3B2-118,118,5.3,SC-5.3-11,Bengaluru Rural,83,226,54,True,True,True,True,True,True,True,True,True,0.0053,0.0000,0.0063,0.0113,0.5133,0.6133,True,PASS,NONE
+GS-V2-3B2-119,119,5.3,SC-5.3-11,Udupi,80,220,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0065,0.0023,0.5000,0.6000,True,PASS,NONE
+GS-V2-3B2-120,120,5.3,SC-5.3-11,Bagalkote,81,225,52,True,True,True,True,True,True,True,True,True,0.0000,0.0066,0.0000,0.0021,0.4867,0.4733,True,PASS,NONE
+GS-V2-3B2-121,121,5.3,SC-5.3-11,Kalaburagi,67,221,52,True,True,True,True,True,True,True,True,True,0.0072,0.0000,0.0076,0.0022,0.4733,0.5200,True,PASS,NONE
+GS-V2-3B2-122,122,5.3,SC-5.3-11,Udupi,63,224,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0072,0.0088,0.4733,0.6000,True,PASS,NONE
+GS-V2-3B2-123,123,5.3,SC-5.3-11,Chitradurga,79,220,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0068,0.0113,0.4667,0.6000,True,PASS,NONE
+GS-V2-3B2-124,124,5.3,SC-5.3-11,Chikkaballapura,69,220,51,True,True,True,True,True,True,True,True,True,0.0071,0.0000,0.0074,0.0022,0.5467,0.6133,True,PASS,NONE
+GS-V2-3B2-125,125,7.1,SC-7.1-01,Haveri,77,237,64,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0066,0.0000,0.4867,0.5267,True,PASS,NONE
+GS-V2-3B2-126,126,7.1,SC-7.1-01,Kolar,76,236,63,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0020,0.3867,0.4000,True,PASS,NONE
+GS-V2-3B2-127,127,7.1,SC-7.1-01,Koppal,88,242,61,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0062,0.0000,0.4000,0.4667,True,PASS,NONE
+GS-V2-3B2-128,128,7.1,SC-7.1-01,Chitradurga,81,237,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0064,0.3600,0.4400,True,PASS,NONE
+GS-V2-3B2-129,129,7.1,SC-7.1-01,Bidar,83,238,59,True,True,True,True,True,True,True,True,True,0.0061,0.0000,0.0061,0.0041,0.5067,0.4667,True,PASS,NONE
+GS-V2-3B2-130,130,7.1,SC-7.1-01,Uttara Kannada,72,224,58,True,True,True,True,True,True,True,True,True,0.0000,0.0020,0.0000,0.0021,0.4000,0.5333,True,PASS,NONE
+GS-V2-3B2-131,131,7.1,SC-7.1-01,Uttara Kannada,72,223,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4267,0.4867,True,PASS,NONE
+GS-V2-3B2-132,132,7.1,SC-7.1-01,Yadgir,77,222,59,True,True,True,True,True,True,True,True,True,0.0000,0.0022,0.0000,0.0064,0.4667,0.4533,True,PASS,NONE
+GS-V2-3B2-133,133,7.1,SC-7.1-01,Mandya,78,220,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0066,0.0000,0.4200,0.6067,True,PASS,NONE
+GS-V2-3B2-134,134,7.1,SC-7.1-01,Davanagere,79,230,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0066,0.0000,0.3933,0.5467,True,PASS,NONE
+GS-V2-3B2-135,135,7.1,SC-7.1-01,Vijayapura,75,228,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0066,0.0021,0.4067,0.4533,True,PASS,NONE
+GS-V2-3B2-136,136,7.1,SC-7.1-02,Belagavi,83,221,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0043,0.6600,0.5733,True,PASS,NONE
+GS-V2-3B2-137,137,7.1,SC-7.1-02,Tumakuru,83,250,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0065,0.0061,0.5267,0.5733,True,PASS,NONE
+GS-V2-3B2-138,138,7.1,SC-7.1-02,Ballari,78,245,55,True,True,True,True,True,True,True,True,True,0.0112,0.0000,0.0000,0.0058,0.4133,0.5000,True,PASS,NONE
+GS-V2-3B2-139,139,7.1,SC-7.1-02,Tumakuru,79,244,52,True,True,True,True,True,True,True,True,True,0.0172,0.0021,0.0062,0.0081,0.6867,0.5467,True,PASS,NONE
+GS-V2-3B2-140,140,7.1,SC-7.1-02,Chamarajanagar,78,244,51,True,True,True,True,True,True,True,True,True,0.0000,0.0020,0.0000,0.0081,0.5133,0.5400,True,PASS,NONE
+GS-V2-3B2-141,141,7.1,SC-7.1-02,Mandya,79,233,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0022,0.4733,0.5467,True,PASS,NONE
+GS-V2-3B2-142,142,7.1,SC-7.1-02,Hassan,79,247,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0042,0.3733,0.5000,True,PASS,NONE
+GS-V2-3B2-143,143,7.1,SC-7.1-02,Bidar,80,244,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0081,0.4667,0.5600,True,PASS,NONE
+GS-V2-3B2-144,144,7.1,SC-7.1-02,Dakshina Kannada,78,234,56,True,True,True,True,True,True,True,True,True,0.0058,0.0000,0.0000,0.0062,0.5600,0.5867,True,PASS,NONE
+GS-V2-3B2-145,145,7.1,SC-7.1-02,Belagavi,74,233,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0062,0.0081,0.4000,0.5333,True,PASS,NONE
+GS-V2-3B2-146,146,7.1,SC-7.1-02,Yadgir,78,232,52,True,True,True,True,True,True,True,True,True,0.0058,0.0000,0.0000,0.0041,0.5200,0.5133,True,PASS,NONE
+GS-V2-3B2-147,147,7.1,SC-7.1-03,Kolar,83,247,61,True,True,True,True,True,True,True,True,True,0.0051,0.0063,0.0058,0.0040,0.5200,0.4800,True,PASS,NONE
+GS-V2-3B2-148,148,7.1,SC-7.1-03,Yadgir,82,248,57,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0020,0.4267,0.4000,True,PASS,NONE
+GS-V2-3B2-149,149,7.1,SC-7.1-03,Dakshina Kannada,76,241,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4400,0.6000,True,PASS,NONE
+GS-V2-3B2-150,150,7.1,SC-7.1-03,Kolar,78,243,55,True,True,True,True,True,True,True,True,True,0.0000,0.0021,0.0120,0.0020,0.4067,0.4533,True,PASS,NONE
+GS-V2-3B2-151,151,7.1,SC-7.1-03,Hassan,78,225,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3800,0.5533,True,PASS,NONE
+GS-V2-3B2-152,152,7.1,SC-7.1-03,Kalaburagi,90,242,58,True,True,True,True,True,True,True,True,True,0.0054,0.0000,0.0120,0.0041,0.4733,0.4867,True,PASS,NONE
+GS-V2-3B2-153,153,7.1,SC-7.1-03,Mandya,77,240,56,True,True,True,True,True,True,True,True,True,0.0000,0.0042,0.0000,0.0040,0.3867,0.4267,True,PASS,NONE
+GS-V2-3B2-154,154,7.1,SC-7.1-03,Uttara Kannada,81,238,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0020,0.3800,0.4667,True,PASS,NONE
+GS-V2-3B2-155,155,7.1,SC-7.1-03,Hassan,73,245,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4867,0.4600,True,PASS,NONE
+GS-V2-3B2-156,156,7.1,SC-7.1-03,Koppal,73,235,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0020,0.4067,0.4133,True,PASS,NONE
+GS-V2-3B2-157,157,7.1,SC-7.1-03,Vijayanagara,69,240,56,True,True,True,True,True,True,True,True,True,0.0066,0.0000,0.0000,0.0043,0.4533,0.4667,True,PASS,NONE
+GS-V2-3B2-158,158,7.1,SC-7.1-04,Dakshina Kannada,72,252,53,True,True,True,True,True,True,True,True,True,0.0053,0.0020,0.0000,0.0020,0.4600,0.4667,True,PASS,NONE
+GS-V2-3B2-159,159,7.1,SC-7.1-04,Hassan,79,229,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0062,0.0000,0.3667,0.5467,True,PASS,NONE
+GS-V2-3B2-160,160,7.1,SC-7.1-04,Chikkamagaluru,75,222,53,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.4267,0.4867,True,PASS,NONE
+GS-V2-3B2-161,161,7.1,SC-7.1-04,Bagalkote,81,237,60,True,True,True,True,True,True,True,True,True,0.0000,0.0062,0.0061,0.0021,0.4933,0.5333,True,PASS,NONE
+GS-V2-3B2-162,162,7.1,SC-7.1-04,Haveri,72,248,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.3933,0.5600,True,PASS,NONE
+GS-V2-3B2-163,163,7.1,SC-7.1-04,Bengaluru Rural,74,226,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.4200,0.4867,True,PASS,NONE
+GS-V2-3B2-164,164,7.1,SC-7.1-04,Davanagere,77,244,50,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0062,0.0041,0.5000,0.4667,True,PASS,NONE
+GS-V2-3B2-165,165,7.1,SC-7.1-04,Gadag,80,244,57,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3867,0.4800,True,PASS,NONE
+GS-V2-3B2-166,166,7.1,SC-7.1-04,Shivamogga,71,220,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3533,0.4600,True,PASS,NONE
+GS-V2-3B2-167,167,7.1,SC-7.1-04,Kodagu,80,229,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.3933,0.4333,True,PASS,NONE
+GS-V2-3B2-168,168,7.1,SC-7.1-04,Shivamogga,67,240,51,True,True,True,True,True,True,True,True,True,0.0000,0.0084,0.0000,0.0021,0.4800,0.5533,True,PASS,NONE
+GS-V2-3B2-169,169,7.1,SC-7.1-05,Uttara Kannada,82,248,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0060,0.0060,0.4867,0.4267,True,PASS,NONE
+GS-V2-3B2-170,170,7.1,SC-7.1-05,Bengaluru Rural,83,240,53,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.4067,0.3933,True,PASS,NONE
+GS-V2-3B2-171,171,7.1,SC-7.1-05,Bidar,79,231,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4200,0.5200,True,PASS,NONE
+GS-V2-3B2-172,172,7.1,SC-7.1-05,Vijayanagara,75,247,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0040,0.4733,0.4333,True,PASS,NONE
+GS-V2-3B2-173,173,7.1,SC-7.1-05,Bengaluru Rural,79,244,53,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0020,0.3800,0.4267,True,PASS,NONE
+GS-V2-3B2-174,174,7.1,SC-7.1-05,Yadgir,78,232,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0066,0.0021,0.4733,0.4600,True,PASS,NONE
+GS-V2-3B2-175,175,7.1,SC-7.1-05,Vijayapura,82,240,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3933,0.4400,True,PASS,NONE
+GS-V2-3B2-176,176,7.1,SC-7.1-05,Dakshina Kannada,85,233,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.4067,0.4600,True,PASS,NONE
+GS-V2-3B2-177,177,7.1,SC-7.1-05,Belagavi,83,236,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.4000,0.4133,True,PASS,NONE
+GS-V2-3B2-178,178,7.1,SC-7.1-05,Bengaluru Rural,80,233,52,True,True,True,True,True,True,True,True,True,0.0000,0.0022,0.0060,0.0060,0.4867,0.4733,True,PASS,NONE
+GS-V2-3B2-179,179,7.1,SC-7.1-05,Belagavi,82,262,58,True,True,True,True,True,True,True,True,True,0.0000,0.0040,0.0000,0.0060,0.3800,0.4733,True,PASS,NONE
+GS-V2-3B2-180,180,7.1,SC-7.1-06,Ramanagara,75,234,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3933,0.4333,True,PASS,NONE
+GS-V2-3B2-181,181,7.1,SC-7.1-06,Mysuru,74,247,64,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3667,0.4200,True,PASS,NONE
+GS-V2-3B2-182,182,7.1,SC-7.1-06,Tumakuru,76,235,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3867,0.4067,True,PASS,NONE
+GS-V2-3B2-183,183,7.1,SC-7.1-06,Gadag,75,225,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3867,0.4267,True,PASS,NONE
+GS-V2-3B2-184,184,7.1,SC-7.1-06,Haveri,79,220,54,True,True,True,True,True,True,True,True,True,0.0052,0.0000,0.0000,0.0023,0.3867,0.4600,True,PASS,NONE
+GS-V2-3B2-185,185,7.1,SC-7.1-06,Mandya,87,240,57,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.4000,0.4333,True,PASS,NONE
+GS-V2-3B2-186,186,7.1,SC-7.1-06,Davanagere,72,229,51,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3800,0.4400,True,PASS,NONE
+GS-V2-3B2-187,187,7.1,SC-7.1-06,Dakshina Kannada,90,236,55,True,True,True,True,True,True,True,True,True,0.0000,0.0022,0.0000,0.0021,0.4467,0.4600,True,PASS,NONE
+GS-V2-3B2-188,188,7.1,SC-7.1-06,Kalaburagi,77,240,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.3800,0.5067,True,PASS,NONE
+GS-V2-3B2-189,189,7.1,SC-7.1-06,Chamarajanagar,81,234,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0023,0.3733,0.5067,True,PASS,NONE
+GS-V2-3B2-190,190,7.1,SC-7.1-06,Hassan,75,246,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4733,0.4067,True,PASS,NONE
+GS-V2-3B2-191,191,7.1,SC-7.1-07,Vijayanagara,87,227,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0023,0.4067,0.4800,True,PASS,NONE
+GS-V2-3B2-192,192,7.1,SC-7.1-07,Chamarajanagar,75,239,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4600,0.5400,True,PASS,NONE
+GS-V2-3B2-193,193,7.1,SC-7.1-07,Dharwad,88,230,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0023,0.3667,0.4733,True,PASS,NONE
+GS-V2-3B2-194,194,7.1,SC-7.1-07,Mandya,70,246,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0058,0.0000,0.4000,0.4800,True,PASS,NONE
+GS-V2-3B2-195,195,7.1,SC-7.1-07,Dharwad,70,232,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.5000,0.4867,True,PASS,NONE
+GS-V2-3B2-196,196,7.1,SC-7.1-07,Ramanagara,82,232,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4600,0.5467,True,PASS,NONE
+GS-V2-3B2-197,197,7.1,SC-7.1-07,Tumakuru,85,232,60,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0023,0.3867,0.4667,True,PASS,NONE
+GS-V2-3B2-198,198,7.1,SC-7.1-07,Yadgir,71,243,52,True,True,True,True,True,True,True,True,True,0.0000,0.0021,0.0000,0.0000,0.3800,0.4533,True,PASS,NONE
+GS-V2-3B2-199,199,7.1,SC-7.1-07,Davanagere,77,238,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4533,0.5067,True,PASS,NONE
+GS-V2-3B2-200,200,7.1,SC-7.1-07,Kolar,61,246,50,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3733,0.5200,True,PASS,NONE
+GS-V2-3B2-201,201,7.1,SC-7.1-07,Tumakuru,67,242,50,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3733,0.4667,True,PASS,NONE
+GS-V2-3B2-202,202,7.1,SC-7.1-08,Bengaluru Rural,68,240,51,True,True,True,True,True,True,True,True,True,0.0000,0.0021,0.0000,0.0064,0.3800,0.4800,True,PASS,NONE
+GS-V2-3B2-203,203,7.1,SC-7.1-08,Bagalkote,76,236,51,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3867,0.5067,True,PASS,NONE
+GS-V2-3B2-204,204,7.1,SC-7.1-08,Dakshina Kannada,70,235,53,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.3933,0.4933,True,PASS,NONE
+GS-V2-3B2-205,205,7.1,SC-7.1-08,Uttara Kannada,76,230,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.3800,0.4400,True,PASS,NONE
+GS-V2-3B2-206,206,7.1,SC-7.1-08,Kodagu,71,246,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4067,0.5600,True,PASS,NONE
+GS-V2-3B2-207,207,7.1,SC-7.1-08,Kalaburagi,74,223,53,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4667,0.4667,True,PASS,NONE
+GS-V2-3B2-208,208,7.1,SC-7.1-08,Mandya,72,236,50,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.4067,0.4867,True,PASS,NONE
+GS-V2-3B2-209,209,7.1,SC-7.1-08,Ramanagara,71,242,51,True,True,True,True,True,True,True,True,True,0.0000,0.0043,0.0000,0.0022,0.3933,0.4333,True,PASS,NONE
+GS-V2-3B2-210,210,7.1,SC-7.1-08,Chikkaballapura,70,227,50,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0064,0.4400,0.5467,True,PASS,NONE
+GS-V2-3B2-211,211,7.1,SC-7.1-08,Bidar,66,233,51,True,True,True,True,True,True,True,True,True,0.0000,0.0008,0.0153,0.0000,0.4867,0.5067,True,PASS,NONE
+GS-V2-3B2-212,212,7.1,SC-7.1-08,Ramanagara,73,222,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4200,0.4467,True,PASS,NONE
+GS-V2-3B2-213,213,7.1,SC-7.1-09,Haveri,73,230,53,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0022,0.3600,0.4467,True,PASS,NONE
+GS-V2-3B2-214,214,7.1,SC-7.1-09,Bagalkote,64,220,56,True,True,True,True,True,True,True,True,True,0.0000,0.0013,0.0000,0.0000,0.4667,0.5733,True,PASS,NONE
+GS-V2-3B2-215,215,7.1,SC-7.1-09,Udupi,64,231,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4200,0.4667,True,PASS,NONE
+GS-V2-3B2-216,216,7.1,SC-7.1-09,Ballari,71,225,51,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4000,0.5800,True,PASS,NONE
+GS-V2-3B2-217,217,7.1,SC-7.1-09,Chikkamagaluru,75,227,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4067,0.4733,True,PASS,NONE
+GS-V2-3B2-218,218,7.1,SC-7.1-09,Haveri,68,220,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3733,0.4600,True,PASS,NONE
+GS-V2-3B2-219,219,7.1,SC-7.1-09,Kolar,63,222,57,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0022,0.3733,0.5267,True,PASS,NONE
+GS-V2-3B2-220,220,7.1,SC-7.1-09,Bidar,64,220,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3867,0.4533,True,PASS,NONE
+GS-V2-3B2-221,221,7.1,SC-7.1-09,Vijayanagara,62,223,53,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4933,0.4333,True,PASS,NONE
+GS-V2-3B2-222,222,7.1,SC-7.1-09,Uttara Kannada,65,227,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3733,0.4733,True,PASS,NONE
+GS-V2-3B2-223,223,7.1,SC-7.1-10,Kalaburagi,83,240,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4467,0.4200,True,PASS,NONE
+GS-V2-3B2-224,224,7.1,SC-7.1-10,Raichur,70,232,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4733,0.4867,True,PASS,NONE
+GS-V2-3B2-225,225,7.1,SC-7.1-10,Tumakuru,61,221,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3800,0.4333,True,PASS,NONE
+GS-V2-3B2-226,226,7.1,SC-7.1-10,Ballari,63,230,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3733,0.5800,True,PASS,NONE
+GS-V2-3B2-227,227,7.1,SC-7.1-10,Dharwad,78,220,52,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3800,0.4600,True,PASS,NONE
+GS-V2-3B2-228,228,7.1,SC-7.1-10,Belagavi,75,223,57,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0023,0.4000,0.4400,True,PASS,NONE
+GS-V2-3B2-229,229,7.1,SC-7.1-10,Dharwad,74,234,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4000,0.4467,True,PASS,NONE
+GS-V2-3B2-230,230,7.1,SC-7.1-10,Koppal,76,230,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0022,0.4400,0.4800,True,PASS,NONE
+GS-V2-3B2-231,231,7.1,SC-7.1-10,Chitradurga,77,223,58,True,True,True,True,True,True,True,True,True,0.0000,0.0021,0.0000,0.0020,0.3933,0.5267,True,PASS,NONE
+GS-V2-3B2-232,232,7.1,SC-7.1-10,Chikkaballapura,80,245,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4267,0.4667,True,PASS,NONE
+GS-V2-3B2-233,233,8.2,SC-8.2-01,Haveri,104,260,70,True,True,True,True,True,True,True,True,True,0.0048,0.0000,0.0053,0.0000,0.4733,0.4533,True,PASS,NONE
+GS-V2-3B2-234,234,8.2,SC-8.2-01,Dharwad,89,241,60,True,True,True,True,True,True,True,True,True,0.0050,0.0000,0.0062,0.0134,0.3733,0.5467,True,PASS,NONE
+GS-V2-3B2-235,235,8.2,SC-8.2-01,Vijayanagara,91,254,63,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0038,0.4000,0.3867,True,PASS,NONE
+GS-V2-3B2-236,236,8.2,SC-8.2-01,Tumakuru,83,240,65,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.4133,0.3733,True,PASS,NONE
+GS-V2-3B2-237,237,8.2,SC-8.2-01,Belagavi,76,248,60,True,True,True,True,True,True,True,True,True,0.0000,0.0018,0.0000,0.0079,0.3933,0.5333,True,PASS,NONE
+GS-V2-3B2-238,238,8.2,SC-8.2-01,Dakshina Kannada,79,225,59,True,True,True,True,True,True,True,True,True,0.0000,0.0021,0.0064,0.0021,0.3667,0.4667,True,PASS,NONE
+GS-V2-3B2-239,239,8.2,SC-8.2-01,Ballari,74,230,60,True,True,True,True,True,True,True,True,True,0.0000,0.0040,0.0063,0.0021,0.3933,0.4800,True,PASS,NONE
+GS-V2-3B2-240,240,8.2,SC-8.2-01,Kolar,80,258,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3733,0.5333,True,PASS,NONE
+GS-V2-3B2-241,241,8.2,SC-8.2-01,Mysuru,67,227,62,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0067,0.0079,0.3733,0.6000,True,PASS,NONE
+GS-V2-3B2-242,242,8.2,SC-8.2-01,Vijayapura,97,253,69,True,True,True,True,True,True,True,True,True,0.0000,0.0058,0.0000,0.0134,0.3867,0.5200,True,PASS,NONE
+GS-V2-3B2-243,243,8.2,SC-8.2-01,Gadag,78,231,60,True,True,True,True,True,True,True,True,True,0.0000,0.0008,0.0000,0.0000,0.3933,0.5400,True,PASS,NONE
+GS-V2-3B2-244,244,8.2,SC-8.2-01,Davanagere,75,222,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.3800,0.4533,True,PASS,NONE
+GS-V2-3B2-245,245,8.2,SC-8.2-02,Kodagu,80,224,64,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0121,0.3867,0.5133,True,PASS,NONE
+GS-V2-3B2-246,246,8.2,SC-8.2-02,Mandya,63,251,62,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0020,0.3933,0.4200,True,PASS,NONE
+GS-V2-3B2-247,247,8.2,SC-8.2-02,Udupi,71,225,61,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0128,0.0041,0.3733,0.5667,True,PASS,NONE
+GS-V2-3B2-248,248,8.2,SC-8.2-02,Chikkamagaluru,76,248,61,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0307,0.0043,0.3733,0.4733,True,PASS,NONE
+GS-V2-3B2-249,249,8.2,SC-8.2-02,Vijayanagara,69,253,60,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0062,0.0040,0.4067,0.4667,True,PASS,NONE
+GS-V2-3B2-250,250,8.2,SC-8.2-02,Bagalkote,77,244,60,True,True,True,True,True,True,True,True,True,0.0000,0.0019,0.0307,0.0120,0.4133,0.4933,True,PASS,NONE
+GS-V2-3B2-251,251,8.2,SC-8.2-02,Kodagu,64,221,57,True,True,True,True,True,True,True,True,True,0.0000,0.0013,0.0000,0.0020,0.3800,0.3800,True,PASS,NONE
+GS-V2-3B2-252,252,8.2,SC-8.2-02,Hassan,78,233,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0128,0.0057,0.3800,0.5267,True,PASS,NONE
+GS-V2-3B2-253,253,8.2,SC-8.2-02,Tumakuru,66,235,67,True,True,True,True,True,True,True,True,True,0.0056,0.0000,0.0060,0.0039,0.4667,0.4867,True,PASS,NONE
+GS-V2-3B2-254,254,8.2,SC-8.2-02,Dakshina Kannada,69,221,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.3667,0.5667,True,PASS,NONE
+GS-V2-3B2-255,255,8.2,SC-8.2-02,Kalaburagi,77,235,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3600,0.4800,True,PASS,NONE
+GS-V2-3B2-256,256,8.2,SC-8.2-03,Kalaburagi,72,242,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0237,0.0061,0.4067,0.4933,True,PASS,NONE
+GS-V2-3B2-257,257,8.2,SC-8.2-03,Belagavi,74,223,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.3800,0.4467,True,PASS,NONE
+GS-V2-3B2-258,258,8.2,SC-8.2-03,Koppal,77,248,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0214,0.0134,0.3667,0.5333,True,PASS,NONE
+GS-V2-3B2-259,259,8.2,SC-8.2-03,Shivamogga,70,235,57,True,True,True,True,True,True,True,True,True,0.0000,0.0019,0.0063,0.0039,0.4733,0.4533,True,PASS,NONE
+GS-V2-3B2-260,260,8.2,SC-8.2-03,Chitradurga,58,234,60,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0073,0.0061,0.4000,0.4333,True,PASS,NONE
+GS-V2-3B2-261,261,8.2,SC-8.2-03,Uttara Kannada,58,241,57,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0214,0.0000,0.3733,0.4067,True,PASS,NONE
+GS-V2-3B2-262,262,8.2,SC-8.2-03,Dharwad,79,223,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0237,0.0120,0.3800,0.4800,True,PASS,NONE
+GS-V2-3B2-263,263,8.2,SC-8.2-03,Chamarajanagar,72,242,60,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0074,0.0134,0.3733,0.5200,True,PASS,NONE
+GS-V2-3B2-264,264,8.2,SC-8.2-03,Bidar,66,230,60,True,True,True,True,True,True,True,True,True,0.0000,0.0019,0.0000,0.0000,0.3733,0.3867,True,PASS,NONE
+GS-V2-3B2-265,265,8.2,SC-8.2-03,Kodagu,71,249,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0071,0.0000,0.3733,0.5133,True,PASS,NONE
+GS-V2-3B2-266,266,8.2,SC-8.2-03,Mysuru,67,234,58,True,True,True,True,True,True,True,True,True,0.0000,0.0019,0.0073,0.0019,0.3800,0.4867,True,PASS,NONE
+GS-V2-3B2-267,267,8.2,SC-8.2-04,Raichur,71,250,61,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0038,0.4400,0.4733,True,PASS,NONE
+GS-V2-3B2-268,268,8.2,SC-8.2-04,Tumakuru,72,231,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0041,0.3867,0.4800,True,PASS,NONE
+GS-V2-3B2-269,269,8.2,SC-8.2-04,Chitradurga,93,246,59,True,True,True,True,True,True,True,True,True,0.0000,0.0020,0.0058,0.0057,0.3667,0.5067,True,PASS,NONE
+GS-V2-3B2-270,270,8.2,SC-8.2-04,Ballari,84,220,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0114,0.0043,0.3667,0.4733,True,PASS,NONE
+GS-V2-3B2-271,271,8.2,SC-8.2-04,Ballari,64,244,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3533,0.4533,True,PASS,NONE
+GS-V2-3B2-272,272,8.2,SC-8.2-04,Chitradurga,63,222,57,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.3933,0.4133,True,PASS,NONE
+GS-V2-3B2-273,273,8.2,SC-8.2-04,Gadag,85,245,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0114,0.0121,0.3600,0.4400,True,PASS,NONE
+GS-V2-3B2-274,274,8.2,SC-8.2-04,Gadag,70,242,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0063,0.0019,0.4067,0.5200,True,PASS,NONE
+GS-V2-3B2-275,275,8.2,SC-8.2-04,Bidar,83,256,65,True,True,True,True,True,True,True,True,True,0.0059,0.0000,0.0000,0.0019,0.4600,0.4600,True,PASS,NONE
+GS-V2-3B2-276,276,8.2,SC-8.2-04,Raichur,81,244,58,True,True,True,True,True,True,True,True,True,0.0053,0.0041,0.0000,0.0019,0.4533,0.5467,True,PASS,NONE
+GS-V2-3B2-277,277,8.2,SC-8.2-05,Chitradurga,78,264,63,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4200,0.5333,True,PASS,NONE
+GS-V2-3B2-278,278,8.2,SC-8.2-05,Kolar,81,240,67,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0265,0.0021,0.4133,0.5867,True,PASS,NONE
+GS-V2-3B2-279,279,8.2,SC-8.2-05,Udupi,78,239,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0065,0.0000,0.4333,0.4667,True,PASS,NONE
+GS-V2-3B2-280,280,8.2,SC-8.2-05,Shivamogga,77,233,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0120,0.0000,0.4200,0.4800,True,PASS,NONE
+GS-V2-3B2-281,281,8.2,SC-8.2-05,Chitradurga,71,241,58,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0019,0.4533,0.5000,True,PASS,NONE
+GS-V2-3B2-282,282,8.2,SC-8.2-05,Bidar,75,241,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4333,0.4867,True,PASS,NONE
+GS-V2-3B2-283,283,8.2,SC-8.2-05,Gadag,88,238,61,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4200,0.4867,True,PASS,NONE
+GS-V2-3B2-284,284,8.2,SC-8.2-05,Ballari,80,226,58,True,True,True,True,True,True,True,True,True,0.0000,0.0021,0.0000,0.0000,0.4267,0.5533,True,PASS,NONE
+GS-V2-3B2-285,285,8.2,SC-8.2-05,Shivamogga,80,252,53,True,True,True,True,True,True,True,True,True,0.0046,0.0038,0.0059,0.0000,0.4400,0.4467,True,PASS,NONE
+GS-V2-3B2-286,286,8.2,SC-8.2-05,Ballari,74,244,59,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0062,0.0039,0.4400,0.5200,True,PASS,NONE
+GS-V2-3B2-287,287,8.2,SC-8.2-06,Kalaburagi,81,234,59,True,True,True,True,True,True,True,True,True,0.0053,0.0000,0.0000,0.0000,0.4400,0.5600,True,PASS,NONE
+GS-V2-3B2-288,288,8.2,SC-8.2-06,Udupi,78,226,62,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0056,0.0000,0.4333,0.5400,True,PASS,NONE
+GS-V2-3B2-289,289,8.2,SC-8.2-06,Yadgir,92,244,59,True,True,True,True,True,True,True,True,True,0.0054,0.0000,0.0054,0.0000,0.4533,0.5600,True,PASS,NONE
+GS-V2-3B2-290,290,8.2,SC-8.2-06,Mandya,68,249,56,True,True,True,True,True,True,True,True,True,0.0068,0.0000,0.0000,0.0000,0.4533,0.5800,True,PASS,NONE
+GS-V2-3B2-291,291,8.2,SC-8.2-06,Bengaluru Rural,78,253,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0061,0.0020,0.4133,0.4467,True,PASS,NONE
+GS-V2-3B2-292,292,8.2,SC-8.2-06,Mysuru,89,245,53,True,True,True,True,True,True,True,True,True,0.0000,0.0020,0.0058,0.0020,0.4133,0.4400,True,PASS,NONE
+GS-V2-3B2-293,293,8.2,SC-8.2-06,Kodagu,80,244,56,True,True,True,True,True,True,True,True,True,0.0000,0.0116,0.0056,0.0038,0.4333,0.4933,True,PASS,NONE
+GS-V2-3B2-294,294,8.2,SC-8.2-06,Davanagere,76,247,55,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4733,0.4867,True,PASS,NONE
+GS-V2-3B2-295,295,8.2,SC-8.2-06,Ramanagara,77,248,52,True,True,True,True,True,True,True,True,True,0.0050,0.0081,0.0000,0.0000,0.4867,0.5933,True,PASS,NONE
+GS-V2-3B2-296,296,8.2,SC-8.2-06,Vijayapura,79,254,56,True,True,True,True,True,True,True,True,True,0.0056,0.0000,0.0057,0.0000,0.4400,0.5733,True,PASS,NONE
+GS-V2-3B2-297,297,8.2,SC-8.2-07,Chitradurga,84,234,56,True,True,True,True,True,True,True,True,True,0.0000,0.0020,0.0000,0.0040,0.4600,0.6133,True,PASS,NONE
+GS-V2-3B2-298,298,8.2,SC-8.2-07,Chikkaballapura,76,257,53,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4533,0.5067,True,PASS,NONE
+GS-V2-3B2-299,299,8.2,SC-8.2-07,Haveri,71,250,51,True,True,True,True,True,True,True,True,True,0.0065,0.0019,0.0000,0.0038,0.4800,0.6200,True,PASS,NONE
+GS-V2-3B2-300,300,8.2,SC-8.2-07,Chikkamagaluru,79,251,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0040,0.4400,0.4933,True,PASS,NONE
+GS-V2-3B2-301,301,8.2,SC-8.2-07,Kolar,75,245,51,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0265,0.0000,0.4800,0.5600,True,PASS,NONE
+GS-V2-3B2-302,302,8.2,SC-8.2-07,Udupi,67,256,50,True,True,True,True,True,True,True,True,True,0.0049,0.0000,0.0000,0.0000,0.4067,0.6067,True,PASS,NONE
+GS-V2-3B2-303,303,8.2,SC-8.2-07,Chikkamagaluru,75,256,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0060,0.0000,0.5133,0.5533,True,PASS,NONE
+GS-V2-3B2-304,304,8.2,SC-8.2-07,Chikkamagaluru,87,242,53,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.4667,0.4667,True,PASS,NONE
+GS-V2-3B2-305,305,8.2,SC-8.2-07,Vijayapura,71,247,52,True,True,True,True,True,True,True,True,True,0.0000,0.0008,0.0000,0.0078,0.4333,0.5400,True,PASS,NONE
+GS-V2-3B2-306,306,8.2,SC-8.2-07,Vijayapura,79,243,51,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0122,0.0000,0.4600,0.4800,True,PASS,NONE
+GS-V2-3B2-307,307,8.2,SC-8.2-08,Vijayapura,82,257,52,True,True,True,True,True,True,True,True,True,0.0000,0.0041,0.0122,0.0041,0.4667,0.5200,True,PASS,NONE
+GS-V2-3B2-308,308,8.2,SC-8.2-08,Ramanagara,72,234,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0067,0.0021,0.5067,0.5067,True,PASS,NONE
+GS-V2-3B2-309,309,8.2,SC-8.2-08,Haveri,77,234,56,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0021,0.4467,0.4400,True,PASS,NONE
+GS-V2-3B2-310,310,8.2,SC-8.2-08,Dharwad,81,220,53,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4600,0.4667,True,PASS,NONE
+GS-V2-3B2-311,311,8.2,SC-8.2-08,Koppal,75,225,56,True,True,True,True,True,True,True,True,True,0.0058,0.0000,0.0053,0.0105,0.4533,0.5533,True,PASS,NONE
+GS-V2-3B2-312,312,8.2,SC-8.2-08,Vijayanagara,77,238,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0130,0.0000,0.4467,0.4933,True,PASS,NONE
+GS-V2-3B2-313,313,8.2,SC-8.2-08,Belagavi,89,232,52,True,True,True,True,True,True,True,True,True,0.0000,0.0022,0.0060,0.0041,0.4333,0.6333,True,PASS,NONE
+GS-V2-3B2-314,314,8.2,SC-8.2-08,Mysuru,76,229,53,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0000,0.0000,0.4467,0.6067,True,PASS,NONE
+GS-V2-3B2-315,315,8.2,SC-8.2-08,Chikkaballapura,83,231,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0063,0.0000,0.4867,0.5600,True,PASS,NONE
+GS-V2-3B2-316,316,8.2,SC-8.2-08,Dharwad,96,253,54,True,True,True,True,True,True,True,True,True,0.0000,0.0000,0.0053,0.0105,0.4267,0.5467,True,PASS,NONE

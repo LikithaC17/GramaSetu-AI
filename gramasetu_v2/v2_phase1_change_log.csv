@@ -1,0 +1,420 @@
+row_index,action,use_case,reasoning_trace_status,details
+237,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+369,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+388,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+394,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+418,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+478,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+479,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+523,APPROVED_BACKFILLED_REASONING,5.2 Group buying and bulk purchases,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+563,APPROVED_RETAINED,7.1 Artisan market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+651,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+732,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+744,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+819,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+999,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1050,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1150,APPROVED_BACKFILLED_REASONING,5.2 Group buying and bulk purchases,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+1169,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1170,REJECTED_QUARANTINED,5.1 Kirana inventory management,N/A_REJECTED,Conversational Residue & Fabricated External URL: Contains multi-turn conversational leakage ('Certainly. The website we referenced earlier is...') and references fabricated URL 'www.harvestquarterly.com'.
+1273,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1518,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1619,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1625,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1731,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1738,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+1763,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+1771,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1776,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1828,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1840,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1847,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1857,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1929,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+1932,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+2013,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2054,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2094,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+2131,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2145,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+2261,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2301,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2479,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2488,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2503,APPROVED_BACKFILLED_REASONING,8.1 Women's SHG management and fulfilment,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+2525,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2545,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2604,APPROVED_RETAINED,7.1 Artisan market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2667,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2674,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2708,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2761,APPROVED_BACKFILLED_REASONING,8.1 Women's SHG management and fulfilment,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+2889,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2909,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+2947,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3019,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3034,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3054,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3088,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+3112,APPROVED_BACKFILLED_REASONING,8.1 Women's SHG management and fulfilment,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+3207,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3407,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3501,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3577,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3603,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3743,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3882,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+3926,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3936,APPROVED_RETAINED,7.1 Artisan market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3975,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+3989,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4016,APPROVED_BACKFILLED_REASONING,5.2 Group buying and bulk purchases,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+4054,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4115,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4172,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4184,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4185,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+4285,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4361,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4385,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4420,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4428,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4558,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4596,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4685,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+4752,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4832,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4843,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+4852,APPROVED_BACKFILLED_REASONING,8.1 Women's SHG management and fulfilment,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+4920,REJECTED_QUARANTINED,5.2 Group buying and bulk purchases,N/A_REJECTED,"Subtle Foreign Geographic Hallucination: Prompt mentions Mandya district, but completion discusses Indonesian coffee cooperatives ('Lengon Village')."
+4954,REJECTED_QUARANTINED,6.1 Farmer market access,N/A_REJECTED,Irrelevant Linguistic / Dictionary Translation: Asks for English translation of the Devanagari Mandali word 'टेचणा' (to strain/filter); completely outside rural commerce scope.
+5087,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+5115,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+5211,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+5243,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+5305,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+5386,APPROVED_RETAINED,7.1 Artisan market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+5490,APPROVED_RETAINED,7.1 Artisan market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+5752,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+5793,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+5818,REJECTED_QUARANTINED,5.2 Group buying and bulk purchases,N/A_REJECTED,"Foreign Geographic Location Mismatch: Discusses input supply shops in Mwea and Wanguru, which are locations in Kirinyaga County, Kenya."
+5886,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+5924,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+5990,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6006,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6087,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6097,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6220,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6261,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6325,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6361,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6377,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6397,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6408,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6596,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6611,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6657,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6665,APPROVED_BACKFILLED_REASONING,8.1 Women's SHG management and fulfilment,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+6713,REJECTED_QUARANTINED,5.2 Group buying and bulk purchases,N/A_REJECTED,Incomplete & Truncated Definition: Only 37 words long; cuts off mid-thought without operational rural commerce guidance.
+6818,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6918,APPROVED_RETAINED,8.2 Rural youth employment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6978,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+6980,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+6989,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7035,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7052,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7112,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7132,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+7187,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+7217,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7232,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7365,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7383,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7413,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7446,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7502,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7504,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7531,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7571,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7638,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7680,APPROVED_BACKFILLED_REASONING,8.2 Rural youth employment,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+7708,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+7756,APPROVED_BACKFILLED_REASONING,8.1 Women's SHG management and fulfilment,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+7766,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+7780,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7868,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7934,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+7989,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+8012,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+8046,APPROVED_BACKFILLED_REASONING,5.3 Affordable transportation and freight,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+8148,APPROVED_BACKFILLED_REASONING,5.2 Group buying and bulk purchases,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+8209,APPROVED_RETAINED,7.1 Artisan market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+8330,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+8418,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+8419,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+8481,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+8524,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+8656,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+8735,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+8809,REJECTED_QUARANTINED,5.1 Kirana inventory management,N/A_REJECTED,"Reading Comprehension Test Passage Artifact: Academic reading comprehension answer ('Based on the provided passage, the benefits to farmers are: 1. Increased Incomes...') lacking operational advisory depth."
+8822,REJECTED_QUARANTINED,5.2 Group buying and bulk purchases,N/A_REJECTED,Static Uninstructed Database Record Snippet: Raw agricultural metadata snippet for Chikkaballapur ('**Agricultural Data Record: Chikkaballapur District**') without actionable advice.
+8842,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+8846,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+8912,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+8982,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+8991,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+9025,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9068,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+9080,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9204,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9227,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9334,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9401,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9464,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9489,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9552,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+9603,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9677,APPROVED_BACKFILLED_REASONING,5.2 Group buying and bulk purchases,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+9725,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9751,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9768,APPROVED_BACKFILLED_REASONING,5.2 Group buying and bulk purchases,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+9807,APPROVED_BACKFILLED_REASONING,7.1 Artisan market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+9835,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9848,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+9863,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10030,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+10054,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10080,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10082,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10085,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10087,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10098,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+10152,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10178,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+10199,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+10239,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10269,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10362,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10377,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10430,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10439,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10447,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10510,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10514,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10540,APPROVED_BACKFILLED_REASONING,5.2 Group buying and bulk purchases,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+10563,REJECTED_QUARANTINED,5.1 Kirana inventory management,N/A_REJECTED,Reading Comprehension Excerpt: Only 77 words; reading comprehension excerpt on KRIBHCO without specific operational planning.
+10575,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+10594,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10632,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+10633,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10834,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+10835,APPROVED_RETAINED,8.2 Rural youth employment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+11083,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+11088,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+11092,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+11102,APPROVED_BACKFILLED_REASONING,5.2 Group buying and bulk purchases,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+11118,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+11317,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+11363,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+11423,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+11508,APPROVED_RETAINED,7.1 Artisan market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+11509,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+11536,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+11767,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+11871,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12041,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12043,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12135,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12136,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12150,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12180,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12188,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12326,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12494,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12505,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12548,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12551,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12587,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12645,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12648,APPROVED_RETAINED,7.1 Artisan market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12664,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12709,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12801,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12818,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12872,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12949,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+12985,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13047,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13052,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13067,APPROVED_RETAINED,8.2 Rural youth employment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13326,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13465,APPROVED_BACKFILLED_REASONING,8.1 Women's SHG management and fulfilment,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+13471,APPROVED_RETAINED,7.1 Artisan market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13476,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13542,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13549,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+13628,REJECTED_QUARANTINED,5.2 Group buying and bulk purchases,N/A_REJECTED,Truncated Raw Market Snippet: Only 52 words; incomplete 2019 price snippet ('# Cotton Market Report... Price: 5550 RS PER QUINTAL') lacking advisory recommendations.
+13656,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+13729,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+13761,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13763,REJECTED_QUARANTINED,5.2 Group buying and bulk purchases,N/A_REJECTED,Uninformative Data Refusal: Only 58 words; uninformative data refusal stating contact number for Tulsi marketing is unavailable.
+13794,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+13828,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13837,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13847,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13852,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+13886,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13894,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+13969,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+13991,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14008,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14067,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+14245,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14257,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14306,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14373,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14382,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14386,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14443,REJECTED_QUARANTINED,5.1 Kirana inventory management,N/A_REJECTED,Uninformative Data Refusal: Only 35 words; uninformative response stating no specific organizations are named in the text.
+14447,APPROVED_BACKFILLED_REASONING,8.1 Women's SHG management and fulfilment,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+14454,REJECTED_QUARANTINED,5.2 Group buying and bulk purchases,N/A_REJECTED,Non-Actionable Truncated Snippet: Only 50 words; brief negative response stating generic seeds cannot be purchased online without actionable guidance.
+14456,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14533,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14555,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14607,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+14619,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14651,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14652,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14683,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+14685,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14711,APPROVED_BACKFILLED_REASONING,5.2 Group buying and bulk purchases,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+14743,APPROVED_BACKFILLED_REASONING,8.1 Women's SHG management and fulfilment,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+14838,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14909,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+14963,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14967,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14970,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14978,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14982,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+14988,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15041,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+15060,APPROVED_BACKFILLED_REASONING,5.2 Group buying and bulk purchases,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+15092,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15103,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15129,APPROVED_RETAINED,7.1 Artisan market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15144,APPROVED_RETAINED,8.2 Rural youth employment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15172,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+15173,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15183,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15303,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15384,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15408,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+15425,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15487,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+15524,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15527,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15536,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15581,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15669,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15690,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15726,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15731,APPROVED_BACKFILLED_REASONING,8.1 Women's SHG management and fulfilment,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+15781,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15846,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15850,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15851,REJECTED_QUARANTINED,5.1 Kirana inventory management,N/A_REJECTED,Uninformative Data Refusal: Only 72 words; refusal stating Rajfed contract number is unlisted without actionable operational recommendations.
+15940,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15961,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+15977,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16014,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16023,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16024,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+16046,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16076,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+16136,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16199,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16244,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16273,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16298,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16330,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16478,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+16479,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16500,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16533,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16599,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16743,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16799,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+16801,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16804,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16839,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16846,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16847,APPROVED_RETAINED,8.2 Rural youth employment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+16910,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17094,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17172,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17224,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17433,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+17553,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17692,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+17711,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17722,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17769,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17771,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17804,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17857,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17931,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17936,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+17937,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18085,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18133,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18226,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18291,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18309,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18330,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+18457,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18468,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18492,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18528,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+18546,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18583,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18607,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18659,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18682,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18726,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18767,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18780,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18792,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18799,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18853,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18880,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18891,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18917,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+18994,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19007,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+19019,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19024,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19025,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+19059,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19124,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19132,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19150,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19169,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19194,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19254,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19259,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19290,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19323,APPROVED_RETAINED,5.3 Affordable transportation and freight,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19354,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+19466,APPROVED_RETAINED,5.1 Kirana inventory management,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19539,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19568,APPROVED_BACKFILLED_REASONING,5.1 Kirana inventory management,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+19579,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19625,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19639,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19687,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19728,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19748,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19817,APPROVED_RETAINED,8.1 Women's SHG management and fulfilment,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19842,APPROVED_BACKFILLED_REASONING,6.1 Farmer market access,SYNTHETIC_BACKFILLED,High quality operational record; reasoning trace backfilled with concise factual summary.
+19878,APPROVED_RETAINED,6.1 Farmer market access,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.
+19907,APPROVED_RETAINED,5.2 Group buying and bulk purchases,PRESERVED_ORIGINAL,High quality operational record; original reasoning trace intact.

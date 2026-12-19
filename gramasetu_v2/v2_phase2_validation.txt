@@ -1,0 +1,90 @@
+==================================================================================
+GRAMASETU AI VERSION 2 - PHASE 2 INTEGRITY VALIDATION & RECONCILIATION
+==================================================================================
+
+Validation Timestamp: 2026-12-05 19:17:09
+Auditor: Senior AI/ML & Data Quality Engineer
+
+----------------------------------------------------------------------------------
+1. TIER 1 CANDIDATE PROCESSING RECONCILIATION
+----------------------------------------------------------------------------------
+Total Tier 1 Candidates Processed:           625
+Total APPROVED_FOR_V2 Records:               102
+Total REJECTED Records:                      477
+Total RESERVED_FOR_FUTURE_REVIEW Records:    15
+Total REQUIRES_EXPERT_VERIFICATION Records:  31
+
+Reconciliation Sum Check:
+  102 + 477 + 15 + 31 = 625 (Expected: 625) -> EXACT MATCH
+Unique Original Row Indices Verified:        625 / 625 -> ZERO DUPLICATES
+
+----------------------------------------------------------------------------------
+2. TIER 1 CATEGORY-WISE PARTITIONING
+----------------------------------------------------------------------------------
+  Post-Harvest Storage & Preservation Logistics (470):
+    * APPROVED_FOR_V2:               91
+    * REJECTED:                     348
+    * RESERVED_FOR_FUTURE_REVIEW:     7
+    * REQUIRES_EXPERT_VERIFICATION:  24
+    Sum: 91 + 348 + 7 + 24 = 470
+
+  Mandi Price Discovery & Market Access (67):
+    * APPROVED_FOR_V2:                6
+    * REJECTED:                      58
+    * RESERVED_FOR_FUTURE_REVIEW:     2
+    * REQUIRES_EXPERT_VERIFICATION:   1
+    Sum: 6 + 58 + 2 + 1 = 67
+
+  FPO & Cooperative Collective Action (88):
+    * APPROVED_FOR_V2:                5
+    * REJECTED:                      71
+    * RESERVED_FOR_FUTURE_REVIEW:     6
+    * REQUIRES_EXPERT_VERIFICATION:   6
+    Sum: 5 + 71 + 6 + 6 = 88
+
+----------------------------------------------------------------------------------
+3. ACTUAL APPROVED COUNTS VS PLANNED TIER 1 ALLOCATIONS
+----------------------------------------------------------------------------------
+  5.1 Kirana inventory management           : Actual=  0 | Planned=  0 | Diff=  +0
+  5.2 Group buying and bulk purchases       : Actual= 18 | Planned= 75 | Diff= -57
+  5.3 Affordable transportation and freight : Actual= 41 | Planned=110 | Diff= -69
+  6.1 Farmer market access                  : Actual= 41 | Planned=215 | Diff=-174
+  7.1 Artisan market access                 : Actual=  1 | Planned=  0 | Diff=  +1
+  8.1 Women's SHG management and fulfilment : Actual=  1 | Planned=  0 | Diff=  +1
+  8.2 Rural youth employment                : Actual=  0 | Planned=  0 | Diff=  +0
+  TOTAL APPROVED TIER 1                     : Actual=102 | Planned=400 | Diff=-298
+
+----------------------------------------------------------------------------------
+4. REVISED SYNTHETIC AUGMENTATION REQUIREMENTS (TO REACH 2,000 TARGET)
+----------------------------------------------------------------------------------
+  Formula: Revised Synthetic = 2,000 - Clean Baseline (406) - Actual Tier 1 Approved (102)
+  Total Revised Synthetic Requirement: 1492 records
+
+  5.1 Kirana inventory management           : Target 400 - Base 124 - T1   0 = 276 synthetic
+  5.2 Group buying and bulk purchases       : Target 500 - Base 174 - T1  18 = 308 synthetic
+  5.3 Affordable transportation and freight : Target 300 - Base  15 - T1  41 = 244 synthetic
+  6.1 Farmer market access                  : Target 300 - Base  37 - T1  41 = 222 synthetic
+  7.1 Artisan market access                 : Target 200 - Base  11 - T1   1 = 188 synthetic
+  8.1 Women's SHG management and fulfilment : Target 200 - Base  39 - T1   1 = 160 synthetic
+  8.2 Rural youth employment                : Target 100 - Base   6 - T1   0 =  94 synthetic
+  Sum: 1492 | Full V2 Total: 406 + 102 + 1492 = 2000 (EXACT MATCH)
+
+----------------------------------------------------------------------------------
+5. REJECTION REASON AUDIT BREAKDOWN
+----------------------------------------------------------------------------------
+  Example-Case Template Hallucination / Boilerplate      : 258
+  Pure Field Agronomy / Soil / Irrigation Outside 7 Use Cases: 123
+  Off-Topic / Non-India / Foreign Finance / Tech / General Chat:  72
+  Synthetic Persona / Roleplay Noise                     :  12
+  Broken / Missing-Context / Placeholder Failure         :   7
+  RLHF Evaluation Comparison Leak                        :   3
+  Duplicate Jharkhand Prompt Variation                   :   2
+  Total Rejected: 477
+
+----------------------------------------------------------------------------------
+6. IMMUTABILITY CONFIRMATION
+----------------------------------------------------------------------------------
+  Source Dataset SHA-256: 42c8cb8cd9216fabff362349f050ef534686b6878b96f7f0c35e1812a888cf9a (VERIFIED UNTOUCHED)
+  Phase 1 Cleaned, Rejected, Change Log, Validation, Report, Allocation Matrix: VERIFIED UNTOUCHED
+
+STOPPING GATE: Phase 2 complete. No synthetic generation, dataset merge, or fine-tuning executed.

@@ -1,0 +1,47 @@
+================================================================================
+GRAMASETU AI - DATASET AUDIT & INTEGRITY VALIDATION
+================================================================================
+
+Validation Timestamp: 2026-11-28 22:51:56
+Source File: gramasetu_rural_commerce (augmented) (1).csv
+Source File Size: 206,559,929 bytes
+Source File SHA-256: 42c8cb8cd9216fabff362349f050ef534686b6878b96f7f0c35e1812a888cf9a
+Source File Status: 100% UNTOUCHED, UNMODIFIED AND PRESERVED
+
+--------------------------------------------------------------------------------
+1. EXACT RECORD COUNT RECONCILIATION
+--------------------------------------------------------------------------------
+Total Source Records in Original CSV:    19,929
+Total Records in complete_audit.csv:     19,929
+Total Records in relevant_records.csv:   419
+Total Records in needs_review_records.csv:2,806
+Total Records in mismatch_records.csv:   16,704
+Total Records in cleaned_gramasetu_dataset.csv: 419
+Total Batches in audit_progress.csv:     20
+
+Mathematical Sum Check (Relevant + Needs_Review + Mismatch):
+  419 + 2,806 + 16,704 = 19,929
+  Matches complete_audit.csv count:      YES (EXACT MATCH)
+  Matches source dataset record count:   YES (EXACT MATCH)
+
+--------------------------------------------------------------------------------
+2. ROW INDEX INTEGRITY & SEQUENCE VALIDATION
+--------------------------------------------------------------------------------
+Total row indices processed:             19,929
+Unique row indices:                      19,929
+Duplicate row index count:               0
+Index range:                             0 to 19928
+Continuous sequence check:               YES (PERFECT 100% SEQUENCE [0 to 19,928])
+Processing scope:                        100% COMPLETE (ZERO UNPROCESSED / NON-SAMPLED)
+
+--------------------------------------------------------------------------------
+3. FILE ACCESSIBILITY & ARTIFACT METRICS
+--------------------------------------------------------------------------------
+  complete_audit.csv              : Size= 209,958,210 bytes | CSV Records=19,929
+  relevant_records.csv            : Size=   6,464,800 bytes | CSV Records=   419
+  needs_review_records.csv        : Size=  24,181,305 bytes | CSV Records= 2,806
+  mismatch_records.csv            : Size= 179,312,499 bytes | CSV Records=16,704
+  cleaned_gramasetu_dataset.csv   : Size=   6,396,608 bytes | CSV Records=   419
+  audit_progress.csv              : Size=       1,398 bytes | CSV Records=    20
+
+OVERALL INTEGRITY RESULT: ALL AUDIT RECONCILIATIONS PASSED WITH ZERO DISCREPANCIES.
