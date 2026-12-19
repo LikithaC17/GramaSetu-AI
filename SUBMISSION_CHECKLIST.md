@@ -9,7 +9,7 @@
 
 | Deliverable Item | Current Status | URL / Local Value | Action Required Before Final Portal Submit |
 |---|---|---|---|
-| **GitHub Repository URL** | **MISSING — LOCAL GIT READY, NOT PUSHED** | *Initialized locally on branch `main` with [`.gitignore`](.gitignore); no GitHub remote configured* | Create empty GitHub repo, run `git remote add origin <URL>` and `git push -u origin main`, then insert URL |
+| **GitHub Repository URL** | **CONNECTED / READY FOR PUSH** | `https://github.com/LikithaC17/GramaSetu-AI` | Existing public repo configured as `origin` (`branch main` reconciled safely with remote history) |
 | **Hugging Face Model URL** | **MISSING — NOT TRAINED / NOT PUBLISHED** | *No trained model or LoRA adapter exists (`0` `.safetensors`/`.bin` checkpoints)* | Execute Qwen3.5-2B LoRA training after dataset completion, evaluate, and push adapter/model card to HF Hub |
 | **Hugging Face Dataset URL** | **MISSING — NOT PUBLISHED** | *V1/V2 datasets exist locally only* | Upload verified V2 dataset + [`DATASET_CARD.md`](DATASET_CARD.md) to HF Hub if required |
 | **Kaggle Dataset / Model URL** | **MISSING — NOT PUBLISHED** | *No Kaggle URL or metadata manifest in workspace* | Publish dataset/model bundle on Kaggle and insert public URL if required |

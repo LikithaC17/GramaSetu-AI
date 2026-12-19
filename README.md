@@ -31,7 +31,7 @@ GramaSetu AI's V2 pipeline prioritizes strict **zero-fabrication provenance** an
 
 | Stage / Artifact | Status | Record Count | Key Location |
 |---|---|---:|---|
-| **V1 Raw Augmented Source** | Preserved (Immutable) | `19,929` | [`gramasetu_rural_commerce (augmented) (1).csv`](gramasetu_rural_commerce%20(augmented)%20(1).csv) |
+| **V1 Raw Augmented Source** | Preserved (Immutable) | `19,929` | `gramasetu_rural_commerce (augmented) (1).csv` *(preserved locally; excluded via `.gitignore`)* |
 | **V1 Full Audit** | Completed & Reconciled | `419` Relevant / `2,806` Review / `16,704` Mismatch | [`gramasetu_audit_output/`](gramasetu_audit_output/audit_report.txt) |
 | **V2 Phase 1 (Baseline Cleaning)** | Completed (`13` quarantined, `78` trace backfills) | **`406`** | [`v2_phase1_cleaned.csv`](gramasetu_v2/v2_phase1_cleaned.csv) |
 | **V2 Phase 2 (Tier-1 Review)** | Completed (`625` audited; `477` rejected, `15` reserved, `31` expert review) | **`102`** | [`v2_phase2_approved.csv`](gramasetu_v2/v2_phase2_approved.csv) |
@@ -41,7 +41,10 @@ GramaSetu AI's V2 pipeline prioritizes strict **zero-fabrication provenance** an
 | **Remaining Synthetic Target (`3B-3`–`3B-5`)** | **Not Yet Started** | `1,076` planned | [`v2_phase3_generation_plan.md`](gramasetu_v2/v2_phase3_generation_plan.md) |
 | **Qwen3.5-2B LoRA Training & Evaluation** | **Not Yet Started (`0` checkpoints / `0` evals)** | N/A | Blocked until full V2 merge & training setup |
 
-> *Note:* An earlier 100-record exploratory Phase 3A pilot (`gramasetu_v2/phase3_pilot/v2_phase3a_synthetic_pilot.csv` *(preserved locally; excluded via `.gitignore`)*) using a 13-column layout is preserved for audit traceability and excluded from the canonical `924`-record `5`-column Phase 3B pool.
+> *Notes:*
+> - All **416** canonical Phase 3B synthetic records (`100` in Batch 3B-1 + `316` in Batch 3B-2) present **illustrative operational scenarios and are not independently verified real-world facts**.
+> - No trained model checkpoints, LoRA adapters, or baseline/fine-tuned evaluation runs currently exist in this repository (`model training is not complete`).
+> - An earlier 100-record exploratory Phase 3A pilot (`gramasetu_v2/phase3_pilot/v2_phase3a_synthetic_pilot.csv` *(preserved locally; excluded via `.gitignore`)*) using a 13-column layout is preserved for audit traceability and excluded from the canonical `924`-record `5`-column Phase 3B pool.
 
 ---
 
@@ -57,3 +60,4 @@ GramaSetu AI's V2 pipeline prioritizes strict **zero-fabrication provenance** an
   - [`gramasetu_auditor.py`](gramasetu_auditor.py), [`run_pipeline.py`](run_pipeline.py), [`independent_validator.py`](independent_validator.py), [`update_reports.py`](update_reports.py)
   - [`execute_phase1.py`](execute_phase1.py), [`execute_phase2.py`](execute_phase2.py), [`build_phase3a_artifacts.py`](build_phase3a_artifacts.py)
 - **V2 Artifacts Directory:** [`gramasetu_v2/`](gramasetu_v2/v2_allocation_matrix.csv)
+- **Archived Colab Notebooks (Preserved from Initial Remote History):** [`GramaSetu_AI.ipynb`](GramaSetu_AI.ipynb), [`GramaSetu_AI_Dataset_Cleaning.ipynb`](GramaSetu_AI_Dataset_Cleaning.ipynb)

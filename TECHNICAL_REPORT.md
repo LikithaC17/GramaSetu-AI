@@ -23,7 +23,7 @@ Rural micro-entrepreneurs across Karnataka face fragmented wholesale purchasing,
 
 ## 2. Version 1 Audit & Root-Cause Discovery (`19,929` Source Records)
 
-An exhaustive automated + independent audit ([`audit_report.txt`](gramasetu_audit_output/audit_report.txt), [`independent_validation_report.txt`](independent_validation_report.txt)) of [`gramasetu_rural_commerce (augmented) (1).csv`](gramasetu_rural_commerce%20(augmented)%20(1).csv) (`206,559,929` bytes, `19,929` records) revealed **97.90% contamination or out-of-scope spillover**:
+An exhaustive automated + independent audit ([`audit_report.txt`](gramasetu_audit_output/audit_report.txt), [`independent_validation_report.txt`](independent_validation_report.txt)) of `gramasetu_rural_commerce (augmented) (1).csv` *(preserved locally; excluded via `.gitignore`)* (`206,559,929` bytes, `19,929` records) revealed **97.90% contamination or out-of-scope spillover**:
 
 | Classification | Count | Share | Key Findings |
 |---|---:|---:|---|

@@ -11,7 +11,7 @@
 
 | Dataset Version / Split | File Path | Rows | Schema Columns | Provenance & Status |
 |---|---|---:|---:|---|
-| **V1 Raw Source** | [`gramasetu_rural_commerce (augmented) (1).csv`](gramasetu_rural_commerce%20(augmented)%20(1).csv) | `19,929` | `5` core cols | Immutable source (`SHA-256: 42c8cb8c...888cf9a`) |
+| **V1 Raw Source** | `gramasetu_rural_commerce (augmented) (1).csv` *(preserved locally; excluded via `.gitignore`)* | `19,929` | `5` core cols | Immutable source (`SHA-256: 42c8cb8c...888cf9a`) |
 | **V1 Audit Clean Subset** | `gramasetu_audit_output/cleaned_gramasetu_dataset.csv` *(preserved locally; excluded via `.gitignore`)* | `419` | `5` core cols | Initial V1 `RELEVANT` filter (`2.10%` of V1) |
 | **V2 Phase 1 Cleaned** | [`gramasetu_v2/v2_phase1_cleaned.csv`](gramasetu_v2/v2_phase1_cleaned.csv) | `406` | `11` cols (6 meta + 5 core) | Verified clean V1 baseline (`13` quarantined; `78` trace backfills) |
 | **V2 Phase 2 Tier-1 Approved** | [`gramasetu_v2/v2_phase2_approved.csv`](gramasetu_v2/v2_phase2_approved.csv) | `102` | `13` cols (8 meta + 5 core) | Approved out of `625` `needs_review` candidates (`16.3%`) |
