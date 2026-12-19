@@ -1,0 +1,24 @@
+{
+  "total_curated_records": 924,
+  "splits": {
+    "train": 739,
+    "validation": 92,
+    "test_heldout": 93
+  },
+  "zero_prompt_overlap_across_splits": true,
+  "by_source_phase": {
+    "Phase_1_Baseline": 406,
+    "Phase_2_Tier1_Approved": 102,
+    "Phase_3B1_Synthetic": 100,
+    "Phase_3B2_Synthetic": 316
+  },
+  "by_use_case_id": {
+    "6.1": 88,
+    "5.2": 207,
+    "5.1": 139,
+    "7.1": 140,
+    "5.3": 200,
+    "8.1": 50,
+    "8.2": 100
+  }
+}

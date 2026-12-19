@@ -37,9 +37,9 @@ GramaSetu AI's V2 pipeline prioritizes strict **zero-fabrication provenance** an
 | **V2 Phase 2 (Tier-1 Review)** | Completed (`625` audited; `477` rejected, `15` reserved, `31` expert review) | **`102`** | [`v2_phase2_approved.csv`](gramasetu_v2/v2_phase2_approved.csv) |
 | **V2 Phase 3B-1 (Calibration Pilot)** | Completed (`100/100` Gate A, `25/25` Gate M) | **`100`** | [`v2_3B1_synthetic_pilot.csv`](gramasetu_v2/phase3_batch_3B1/v2_3B1_synthetic_pilot.csv) |
 | **V2 Phase 3B-2 (Deficit Scale-Up)** | Completed (`316/316` Gate A, `32/32` Gate M) | **`316`** | [`v2_3B2_synthetic.csv`](gramasetu_v2/phase3_batch_3B2/v2_3B2_synthetic.csv) |
-| **Canonical Curated V2 Pool (So Far)** | **Verified Unmerged on Disk (`8.2` at `100/100`)** | **`924 / 2,000`** | Phases 1 + 2 + 3B-1 + 3B-2 |
+| **Canonical Curated V2 Pool (So Far)** | **Verified Unmerged on Disk (`8.2` at `100/100`)** | **`924 / 2,000`** | [`adaption_bundle/`](gramasetu_v2/adaption_bundle/bundle_manifest.json) (`739/92/93` splits) |
 | **Remaining Synthetic Target (`3B-3`–`3B-5`)** | **Not Yet Started** | `1,076` planned | [`v2_phase3_generation_plan.md`](gramasetu_v2/v2_phase3_generation_plan.md) |
-| **Qwen3.5-2B LoRA Training & Evaluation** | **Not Yet Started (`0` checkpoints / `0` evals)** | N/A | Blocked until full V2 merge & training setup |
+| **Adaption App / Qwen3.5-2B LoRA Training** | **Not Completed (`Auth Gate` on `adaptionlabs.ai/app/auth`; CPU-only locally)** | N/A | `0` V2 checkpoints / `0` LLM evals |
 
 > *Notes:*
 > - All **416** canonical Phase 3B synthetic records (`100` in Batch 3B-1 + `316` in Batch 3B-2) present **illustrative operational scenarios and are not independently verified real-world facts**.
@@ -59,5 +59,18 @@ GramaSetu AI's V2 pipeline prioritizes strict **zero-fabrication provenance** an
 - **Pipeline & Validation Scripts (Root):**
   - [`gramasetu_auditor.py`](gramasetu_auditor.py), [`run_pipeline.py`](run_pipeline.py), [`independent_validator.py`](independent_validator.py), [`update_reports.py`](update_reports.py)
   - [`execute_phase1.py`](execute_phase1.py), [`execute_phase2.py`](execute_phase2.py), [`build_phase3a_artifacts.py`](build_phase3a_artifacts.py)
-- **V2 Artifacts Directory:** [`gramasetu_v2/`](gramasetu_v2/v2_allocation_matrix.csv)
+- **V2 Artifacts & Exports:**
+  - Core V2 matrices & reports: [`gramasetu_v2/`](gramasetu_v2/v2_allocation_matrix.csv)
+  - Adaption-ready `924`-record bundle & zero-leakage `739 / 92 / 93` splits: [`gramasetu_v2/adaption_bundle/bundle_manifest.json`](gramasetu_v2/adaption_bundle/bundle_manifest.json)
+  - Dataset & Gate A/M validation charts: [`01_v1_to_v2_audit_funnel.png`](visualizations/01_v1_to_v2_audit_funnel.png), [`02_use_case_coverage_and_gaps.png`](visualizations/02_use_case_coverage_and_gaps.png), [`03_karnataka_geography_and_diversity.png`](visualizations/03_karnataka_geography_and_diversity.png), [`04_gate_a_dedup_and_wordcounts.png`](visualizations/04_gate_a_dedup_and_wordcounts.png)
+  - Ready-to-submit HackCulture text: [`HACKCULTURE_SUBMISSION.md`](HACKCULTURE_SUBMISSION.md)
 - **Archived Colab Notebooks (Preserved from Initial Remote History):** [`GramaSetu_AI.ipynb`](GramaSetu_AI.ipynb), [`GramaSetu_AI_Dataset_Cleaning.ipynb`](GramaSetu_AI_Dataset_Cleaning.ipynb)
+
+---
+
+## 4. Dataset & Validation Visualizations
+
+![V1 to V2 Curation Funnel](visualizations/01_v1_to_v2_audit_funnel.png)
+![Use-Case Coverage and Gaps](visualizations/02_use_case_coverage_and_gaps.png)
+![Karnataka Geography and Diversity](visualizations/03_karnataka_geography_and_diversity.png)
+![Gate A Word Counts and Deduplication](visualizations/04_gate_a_dedup_and_wordcounts.png)

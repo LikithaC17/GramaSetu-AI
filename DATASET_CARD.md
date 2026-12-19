@@ -17,6 +17,7 @@
 | **V2 Phase 2 Tier-1 Approved** | [`gramasetu_v2/v2_phase2_approved.csv`](gramasetu_v2/v2_phase2_approved.csv) | `102` | `13` cols (8 meta + 5 core) | Approved out of `625` `needs_review` candidates (`16.3%`) |
 | **V2 Phase 3B-1 Pilot** | [`gramasetu_v2/phase3_batch_3B1/v2_3B1_synthetic_pilot.csv`](gramasetu_v2/phase3_batch_3B1/v2_3B1_synthetic_pilot.csv) | `100` | `5` core cols | Synthetic (`BATCH_3B1_PILOT_100`), separate provenance CSV |
 | **V2 Phase 3B-2 Batch** | [`gramasetu_v2/phase3_batch_3B2/v2_3B2_synthetic.csv`](gramasetu_v2/phase3_batch_3B2/v2_3B2_synthetic.csv) | `316` | `5` core cols | Synthetic (`BATCH_3B2_MAIN_316`), separate provenance CSV |
+| **Canonical `924` Adaption Bundle & Splits** | [`gramasetu_v2/adaption_bundle/bundle_manifest.json`](gramasetu_v2/adaption_bundle/bundle_manifest.json) | `924` (`739/92/93`) | `19` cols / SFT JSONL | Zero-leakage stratified `train`, `validation`, `test_heldout` exports |
 | **V2 Phase 3A Pre-Blueprint Pilot** *(Superseded)* | `gramasetu_v2/phase3_pilot/v2_phase3a_synthetic_pilot.csv` *(preserved locally; excluded via `.gitignore`)* | `100` | `13` cols | Preserved exploratory pilot prior to `1,492`-record Phase 3B schema lock; **excluded** from canonical V2 pool |
 
 **Core Five-Column Schema:**  

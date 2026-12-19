@@ -9,7 +9,7 @@
 
 | Deliverable Item | Current Status | URL / Local Value | Action Required Before Final Portal Submit |
 |---|---|---|---|
-| **GitHub Repository URL** | **CONNECTED / READY FOR PUSH** | `https://github.com/LikithaC17/GramaSetu-AI` | Existing public repo configured as `origin` (`branch main` reconciled safely with remote history) |
+| **GitHub Repository URL** | **PUBLISHED (`origin/main`)** | `https://github.com/LikithaC17/GramaSetu-AI` | Updated with `924`-row master bundle, `739/92/93` splits, `4` visualizations, and docs |
 | **Hugging Face Model URL** | **MISSING — NOT TRAINED / NOT PUBLISHED** | *No trained model or LoRA adapter exists (`0` `.safetensors`/`.bin` checkpoints)* | Execute Qwen3.5-2B LoRA training after dataset completion, evaluate, and push adapter/model card to HF Hub |
 | **Hugging Face Dataset URL** | **MISSING — NOT PUBLISHED** | *V1/V2 datasets exist locally only* | Upload verified V2 dataset + [`DATASET_CARD.md`](DATASET_CARD.md) to HF Hub if required |
 | **Kaggle Dataset / Model URL** | **MISSING — NOT PUBLISHED** | *No Kaggle URL or metadata manifest in workspace* | Publish dataset/model bundle on Kaggle and insert public URL if required |
@@ -27,6 +27,8 @@
 | **Technical Report (`TECHNICAL_REPORT.md`)** | **READY** | [`TECHNICAL_REPORT.md`](TECHNICAL_REPORT.md) | V1 defects, Phase 1–3B pipeline, Gate A/M results, limitations |
 | **Reproducibility Guide (`REPRODUCIBILITY.md`)** | **READY** | [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) | Script inventory, verification command, SHA-256 locks |
 | **Submission Checklist** | **READY** | [`SUBMISSION_CHECKLIST.md`](SUBMISSION_CHECKLIST.md) | Submission URLs & explicit gap disclosure |
+| **HackCulture Submission Text** | **READY** | [`HACKCULTURE_SUBMISSION.md`](HACKCULTURE_SUBMISSION.md) | Verified copy-paste fields 1–14 |
+| **Adaption Bundle & Visualizations** | **READY** | [`gramasetu_v2/adaption_bundle/`](gramasetu_v2/adaption_bundle/bundle_manifest.json), [`visualizations/`](visualizations/01_v1_to_v2_audit_funnel.png) | `924` master + `739/92/93` splits + `4` verified PNG charts |
 
 ---
 
@@ -40,7 +42,8 @@
 | **V2 Phase 3B-1 (`100` rows)** | **COMPLETE** | Gate A `100/100 PASS`, Gate M `25/25 PASS` | None |
 | **V2 Phase 3B-2 (`316` rows)** | **COMPLETE** | Gate A `316/316 PASS`, Gate M `32/32 PASS`, `45` remediations logged | None |
 | **V2 Batches `3B-3`, `3B-4`, `3B-5` (`1,076` rows)** | **MISSING — NOT STARTED** | Planned: `3B-3` (`300`), `3B-4` (`340`), `3B-5` (`436`) across `5.1, 5.2, 5.3, 6.1, 7.1, 8.1` | Generate & validate remaining `1,076` rows (`not authorized yet`) |
-| **Unified Merged V2 Dataset (`2,000` rows)** | **MISSING — NOT CREATED** | `924` curated rows exist unmerged across P1/P2/3B-1/3B-2 | Merge & globally deduplicate after Phase `3B-5` |
+| **Unified Merged V2 Dataset (`2,000` rows)** | **PARTIAL (`924 / 2,000` BUNDLED)** | `924` canonical rows bundled with `739/92/93` splits in `gramasetu_v2/adaption_bundle/` | Full `2,000`-row merge awaits Batches `3B-3`–`3B-5` |
+| **Adaption App Workflow (`Adaptive Data` / `AutoScientist`)** | **BLOCKED — AUTH REQUIRED** | Stopped at `https://adaptionlabs.ai/app/auth` (`HTTP 400` on auth refresh) | Log into Adaption in browser and upload `gramasetu_v2/adaption_bundle/` |
 | **Training Scripts & Configs** | **MISSING — NOT PRESENT** | `0` LoRA trainer scripts, configs, or `requirements.txt` in repo | Author `Qwen3.5-2B` LoRA training & eval harness |
 | **Trained Model / LoRA Checkpoints** | **MISSING — NOT TRAINED** | `0` checkpoints/adapters in workspace | Run fine-tuning on merged V2 corpus |
 | **Baseline & Fine-Tuned Evaluations** | **MISSING — NOT EXECUTED** | `0` zero-shot vs fine-tuned model evaluation metrics | Run `Qwen3.5-2B` vs LoRA benchmark eval suite |

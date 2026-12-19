@@ -73,11 +73,13 @@ To defeat template repetition and hallucinations ([`v2_phase3_generation_bluepri
 
 ## 4. Planned Qwen3.5-2B LoRA Approach & Current Training Status
 
-- **Base Model & Adaptation Strategy:** `Qwen/Qwen3.5-2B` paired with parameter-efficient **LoRA** via Adaption's adaptive intelligence workflow, formatting the 5 core schema columns (`enhanced_prompt` -> factual `reasoning_trace` + actionable `enhanced_completion`).
-- **Actual Status as of Submission Freeze:**
-  - **Fine-Tuning Execution:** **NOT STARTED** (`0` checkpoints, `0` LoRA adapters, `0` training scripts/configs in workspace).
-  - **Baseline vs Adapted Evaluations:** **NOT STARTED** (`0` quantitative LLM evaluation scores generated yet).
-- **Planned Evaluation Framework (Post-Batch 3B-5):** Held-out benchmark across all 7 use cases comparing zero-shot `Qwen3.5-2B` against `Qwen3.5-2B-LoRA` on arithmetic correctness, Karnataka constraint satisfaction, negative-ROI refusal accuracy, and chemical safety refusal (`0%` restricted pesticide prescriptions).
+- **Base Model & Adaptation Strategy:** `Qwen/Qwen3.5-2B` paired with parameter-efficient **LoRA** via Adaption's adaptive intelligence workflow, formatting the 5 core schema columns (`enhanced_prompt` -> factual `reasoning_trace` + actionable `enhanced_completion`), staged inside [`gramasetu_v2/adaption_bundle/`](gramasetu_v2/adaption_bundle/bundle_manifest.json) (`739` train / `92` val / `93` held-out test, `0` cross-split prompt overlap).
+- **Actual Status & Recorded Blocker:**
+  - **Adaption Platform Access Blocker:** Browser automation reached `https://adaptionlabs.ai/app/auth`, where interactive user sign-in inside the isolated built-in browser session was not completed (`HTTP 400` on auth refresh). Local compute is CPU-only (`torch 2.14.1+cpu`, no GPU).
+  - **Fine-Tuning Execution:** **NOT COMPLETE** (`0` V2 checkpoints, `0` LoRA adapters, `0` V2 training runs executed; earlier [`GramaSetu_AI.ipynb`](GramaSetu_AI.ipynb) reflects V1 Colab inference experiments against a Drive-hosted model not stored in this repo).
+  - **Baseline vs Adapted Evaluations:** **NOT COMPLETE** (`0` quantitative LLM benchmark evaluation metrics generated yet).
+- **Visualizations Generated (`matplotlib` from verified CSVs):**
+  - [`01_v1_to_v2_audit_funnel.png`](visualizations/01_v1_to_v2_audit_funnel.png) | [`02_use_case_coverage_and_gaps.png`](visualizations/02_use_case_coverage_and_gaps.png) | [`03_karnataka_geography_and_diversity.png`](visualizations/03_karnataka_geography_and_diversity.png) | [`04_gate_a_dedup_and_wordcounts.png`](visualizations/04_gate_a_dedup_and_wordcounts.png)
 
 ---
 
